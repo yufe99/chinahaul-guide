@@ -1,0 +1,34 @@
+# ChinaHaul.guide — chinahaul.guide (Cloudflare Pages)
+# Static site in site/ (build.py copies this file + functions/ into
+# site/); API in functions/_lib/api.js. Deploy from site/ so
+# functions/ is packaged.
+name = "chinahaul"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+[vars]
+# Waffo dual mode: "test" until test checkout passes + audit approval,
+# then "prod". test needs WAFFO_TEST_PRIVATE_KEY (secret) +
+# WAFFO_TEST_STORE_ID (var); prod needs WAFFO_PRIVATE_KEY (secret) +
+# WAFFO_STORE_ID (var). Store ID may also be passed once as
+# /api/waffo/admin-setup?storeId=STO_xxx by the signed-in owner.
+# Haul Pass: $14.99 one payment, 45 days, no auto-renewal (price is
+# canonical in functions/_lib/api.js HAUL_PASS + site copy; change
+# both together and re-run admin-setup for a new product).
+WAFFO_ENVIRONMENT = "prod"
+WAFFO_STORE_ID = "STO_0AGbS2lDcG80BrhrOnKr5I"
+WAFFO_MERCHANT_ID = "MER_1FmIzFuGH5GGo16tUZn9sS"
+# Fill after creating the Google OAuth Web client (see AUTH-PAYMENTS.md):
+GOOGLE_CLIENT_ID = "1001028322938-9g9dd08rav193ul6h50ogvc0v6scjca8.apps.googleusercontent.com"
+WAFFO_TEST_STORE_ID = "STO_0AGbS2lDcG80BrhrOnKr5I"
+# WAFFO_STORE_ID = "STO_..."
+
+# Secrets (Pages project, never in this file):
+#   GOOGLE_CLIENT_SECRET / SESSION_SECRET (already set 2026-12-17)
+#   WAFFO_TEST_PRIVATE_KEY (test) / WAFFO_PRIVATE_KEY (prod)
+# Set one at a time only:
+#   wrangler pages secret put <NAME> --project-name chinahaul
+
+[[kv_namespaces]]
+binding = "HAUL_KV"
+id = "2d117a786e7042d0abb53b4d4e3d796e"
