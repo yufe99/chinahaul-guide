@@ -13,6 +13,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
 BASE = "https://chinahaul.guide"
 UPDATED = "2026-12-17"
+GA4_ID = "G-6B4NXXDETE"
+CLARITY_ID = "zuc4f93dqo"
+ANALYTICS = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA4_ID}');</script>
+<script type="text/javascript">(function(c,l,a,r,i,t,y){{c[a]=c[a]||function(){{(c[a].q=c[a].q||[]).push(arguments)}};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}})(window,document,"clarity","script","{CLARITY_ID}");</script>
+"""
 
 NAV = [("Tools","/tools/"),("Field Guides","/field-guides/"),("Cities","/cities/"),("Categories","/categories/"),
        ("Policy Guides","/policy/"),("Blog","/blog/"),("Pricing","/pricing/")]
@@ -306,7 +312,7 @@ def page(p):
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.svg">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="manifest" href="/manifest.json">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
+{ANALYTICS}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
 <header><div class="hwrap"><a class="logo" href="/">China<span>Haul</span>.guide</a><nav>{nav}<span id="account-slot"></span></nav></div></header>
 <main{wide}>{main_html}
 <p class="updated">Last updated {UPDATED}. Prices and policies change — check the official source before you rely on a figure.</p>
