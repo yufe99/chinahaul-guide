@@ -20,6 +20,8 @@ dict(slug="/cities/",
 <div class="card"><h3><a href="/cities/chengdu-shopping-guide/">Chengdu</a></h3><p>Tea, snacks and local designer labels at a slower pace.</p></div>
 <div class="card"><h3><a href="/cities/suzhou-shopping-guide/">Suzhou</a></h3><p>Silk, embroidery fans and sachets along Pingjiang Road, an easy add-on from Shanghai.</p></div>
 <div class="card"><h3><a href="/cities/yiwu-shopping-guide/">Yiwu</a></h3><p>Small commodities and museum-style goods — wholesale first, tourist second.</p></div>
+<div class="card"><h3><a href="/cities/hangzhou-shopping-guide/">Hangzhou</a></h3><p>Lakeside malls, silk and Longjing tea, plus the Sijiqing clothing wholesale maze.</p></div>
+<div class="card"><h3><a href="/cities/xian-shopping-guide/">Xi'an</a></h3><p>Muslim Quarter snacks, Datang Ever Bright City culture goods and calligraphy streets.</p></div>
 </div>
 <h2>Two rules that apply in every city</h2>
 <p>First, the departure tax refund only works in designated refund stores. Since 27 April 2025 the minimum is ¥200 in the same store on the same day; most goods refund about 9% net after the roughly 2% agency fee, and goods must leave China unused within 90 days. Around 14,000 stores participated as of May 2026 reporting, but participation is per store, not per mall — ask before you pay, and run your basket through the <a href="/tools/china-tax-refund-calculator/">tax refund calculator</a>. Second, paying is easiest with <a href="/policy/alipay-wechat-pay-for-foreigners/">Alipay or WeChat Pay linked to a foreign card</a>; set that up before you land, alongside an <a href="/policy/esim-internet-in-china/">eSIM or roaming plan</a>.</p>
