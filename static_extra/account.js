@@ -54,7 +54,7 @@
           ? "Checkout is in test mode (owner only) while we complete payment review."
           : "One payment, 45 days, no auto-renewal. 14-day refund while unused.";
       } else if (note) {
-        note.textContent = "Not on sale yet — checkout is in setup and payment review. The button activates here when it opens; everything else on this site is free today.";
+        note.textContent = "Checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Everything else on this site is free today.";
       }
     }).catch(function () { /* stays disabled with planned copy */ });
     buy.addEventListener("click", function () {
