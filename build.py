@@ -356,7 +356,7 @@ dict(slug="/affiliate-disclosure/", schema="WebPage",
 <li>Affiliate links will be labelled where they appear, not only on this page.</li>
 <li>Commissions will not change guide rankings, city recommendations or price reporting.</li>
 <li>We will not link to counterfeit or replica sellers or agents, at any commission rate.</li>
-<li>The 45-day Haul Pass ($14.99, one payment, no auto-renewal) is described on the <a href="/pricing/">pricing page</a>; checkout opens after payment review. Consults remain planned.</li>
+<li>The 45-day Haul Pass ($14.99, one payment, no auto-renewal) is described on the <a href="/pricing/">pricing page</a>; checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Consults remain planned.</li>
 </ul>
 <p>Questions: hello@chinahaul.guide. See also our <a href="/editorial-policy/">editorial policy</a>.</p>
 """),
