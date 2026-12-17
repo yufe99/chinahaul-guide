@@ -7,13 +7,14 @@ from content_policy import POLICY
 from content_cities import CITIES
 from content_categories import CATEGORIES
 from content_blog import BLOG
+from content_field import FIELD
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
 BASE = "https://chinahaul.guide"
 UPDATED = "2026-12-17"
 
-NAV = [("Tools","/tools/"),("Cities","/cities/"),("Categories","/categories/"),
+NAV = [("Tools","/tools/"),("Field Guides","/field-guides/"),("Cities","/cities/"),("Categories","/categories/"),
        ("Policy Guides","/policy/"),("Blog","/blog/"),("Pricing","/pricing/")]
 
 FOOTER = [
@@ -38,18 +39,23 @@ FOOTER = [
    ("eSIM & internet","/policy/esim-internet-in-china/"),
    ("Customs going home","/policy/customs-duty-bringing-goods-home/"),
    ("What not to bring home","/policy/what-you-cannot-bring-home/")]),
- ("Site",[("Blog","/blog/"),("Pricing","/pricing/"),("About","/about/"),
+ ("Field guides",[("All field guides","/field-guides/"),
+   ("Huaqiangbei floor by floor","/field-guides/huaqiangbei-floor-by-floor/"),
+   ("Yiwu district by district","/field-guides/yiwu-district-by-district/"),
+   ("Bargaining phrase cards","/tools/bargaining-phrase-cards/"),
+   ("Size conversion charts","/tools/china-size-conversion-charts/"),
+   ("Shipping your haul home","/field-guides/shipping-shopping-home-from-china/"),
+   ("$100 / $300 / $1,000 hauls","/field-guides/budget-haul-examples/"),
+   ("One-day shopping routes","/field-guides/one-day-shopping-itineraries/")]),
+ ("Site",[("Blog","/blog/"),("Pricing","/pricing/"),("For brands","/for-brands/"),("Newsletter","/newsletter/"),("About","/about/"),
    ("Contact","/contact/"),("Terms","/terms/"),("Privacy","/privacy/"),
    ("Refund policy","/refund-policy/"),("Editorial policy","/editorial-policy/"),("Affiliate disclosure","/affiliate-disclosure/"),("Sitemap","/sitemap.xml")]),
 ]
 
 CSS = """
-:root{--red:#d92b1f;--vermilion:#f04e23;--jade:#067a5e;--teal:#0a8fa3;--gold:#e8930c;--plum:#2a1454;--ink:#221238;--muted:#5c5470;--bg:#fff6e9;--card:#fff;--line:#f0ddc4;--serif:Georgia,'Iowan Old Style','Times New Roman',serif}
+:root{--red:#d92b1f;--vermilion:#f04e23;--jade:#067a5e;--teal:#0a8fa3;--gold:#e8930c;--plum:#2a1454;--ink:#221238;--muted:#5c5470;--bg:#ffffff;--card:#fff;--line:#ece4f5;--serif:Georgia,'Iowan Old Style','Times New Roman',serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--ink);line-height:1.65;font-size:17px;background:
- radial-gradient(900px 500px at 110% -5%,rgba(240,78,35,.20),transparent 60%),
- radial-gradient(800px 500px at -10% 12%,rgba(10,143,163,.16),transparent 60%),
- radial-gradient(700px 500px at 50% 55%,rgba(232,147,12,.12),transparent 60%),var(--bg)}
+body{margin:0;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;color:var(--ink);line-height:1.65;font-size:17px;background:#ffffff}
 a{color:#b91c1c;text-decoration:none;font-weight:600}a:hover{text-decoration:underline;text-underline-offset:3px}
 header{position:sticky;top:0;z-index:20;background:linear-gradient(92deg,#2a1454 0%,#571c6e 38%,#a4133c 72%,#d92b1f 100%);box-shadow:0 6px 24px rgba(42,20,84,.35)}
 .hwrap{max-width:1160px;margin:auto;padding:12px 18px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
@@ -65,30 +71,30 @@ h2::before{content:"";display:block;width:64px;height:7px;border-radius:99px;mar
 h3{font-size:20px;margin:26px 0 8px}
 .sub{font-size:20px;color:#43365e;margin:0 0 22px}
 mark{background:linear-gradient(180deg,transparent 55%,#ffd166 55%);color:inherit;padding:0 2px}
-.card{background:var(--card);border:2px solid #f3e2c7;border-top:8px solid var(--red);border-radius:20px;padding:22px 24px;margin:18px 0;box-shadow:0 10px 28px rgba(42,20,84,.10);transition:transform .22s ease,box-shadow .22s ease}
+.card{background:var(--card);border:2px solid #efe6f7;border-top:8px solid var(--red);border-radius:20px;padding:22px 24px;margin:18px 0;box-shadow:0 14px 34px rgba(42,20,84,.14);transition:transform .22s ease,box-shadow .22s ease}
 .card:hover{transform:translateY(-5px) rotate(-.3deg);box-shadow:0 20px 40px rgba(42,20,84,.18)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin:22px 0}
 .grid .card{margin:0}.grid h3{margin-top:2px}
-.grid .card:nth-child(6n+1){border-top-color:var(--red);background:linear-gradient(180deg,#fff1ec,#fff)}
-.grid .card:nth-child(6n+2){border-top-color:var(--jade);background:linear-gradient(180deg,#e7f7f0,#fff)}
-.grid .card:nth-child(6n+3){border-top-color:var(--gold);background:linear-gradient(180deg,#fff4d9,#fff)}
-.grid .card:nth-child(6n+4){border-top-color:var(--teal);background:linear-gradient(180deg,#e6f6f9,#fff)}
-.grid .card:nth-child(6n+5){border-top-color:#c2187a;background:linear-gradient(180deg,#fdeaf4,#fff)}
-.grid .card:nth-child(6n+6){border-top-color:#6d28d9;background:linear-gradient(180deg,#f0eaff,#fff)}
+.grid .card:nth-child(6n+1){border-top-color:var(--red);background:linear-gradient(180deg,#ffe3d9,#fff)}
+.grid .card:nth-child(6n+2){border-top-color:var(--jade);background:linear-gradient(180deg,#d3f2e2,#fff)}
+.grid .card:nth-child(6n+3){border-top-color:var(--gold);background:linear-gradient(180deg,#ffe9b8,#fff)}
+.grid .card:nth-child(6n+4){border-top-color:var(--teal);background:linear-gradient(180deg,#cfeef6,#fff)}
+.grid .card:nth-child(6n+5){border-top-color:#c2187a;background:linear-gradient(180deg,#fbd3e7,#fff)}
+.grid .card:nth-child(6n+6){border-top-color:#6d28d9;background:linear-gradient(180deg,#e2d4ff,#fff)}
 .btn{display:inline-block;background:linear-gradient(92deg,var(--red),var(--vermilion));color:#fff;padding:13px 24px;border-radius:999px;font-weight:800;border:0;cursor:pointer;font-size:16px;box-shadow:0 10px 22px rgba(217,43,31,.35);transition:transform .18s}
 .btn:hover{transform:translateY(-2px) scale(1.02);text-decoration:none}
 .btn.ghost{background:#fff;color:#b91c1c;border:2.5px solid var(--red);box-shadow:0 8px 18px rgba(42,20,84,.12)}
 .btn:disabled{opacity:.55;cursor:not-allowed}
 .tag{display:inline-block;background:var(--plum);color:#ffd166;font-size:12.5px;font-weight:800;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.6px;transform:rotate(-1.5deg)}
-.note{background:linear-gradient(92deg,#fff4d9,#ffe9ec);border-left:6px solid var(--gold);padding:16px 20px;border-radius:0 16px 16px 0;margin:22px 0}
+.note{background:linear-gradient(92deg,#ffe9b8,#ffe9ec);border-left:6px solid var(--gold);padding:16px 20px;border-radius:0 16px 16px 0;margin:22px 0}
 table{border-collapse:separate;border-spacing:0;width:100%;margin:18px 0;background:#fff;font-size:15.5px;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(42,20,84,.12);font-variant-numeric:tabular-nums}
-th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #f3e2c7}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #efe6f7}
 th{background:linear-gradient(92deg,var(--plum),#571c6e);color:#fff}
-tr:nth-child(even) td{background:#fff8ec}
+tr:nth-child(even) td{background:#faf5ff}
 label{display:block;font-weight:700;margin:16px 0 6px}
-input,select{width:100%;padding:13px 14px;border:2px solid #e8cf9f;border-radius:14px;font-size:16px;background:#fff}
+input,select{width:100%;padding:13px 14px;border:2px solid #d9c8ff;border-radius:14px;font-size:16px;background:#fff}
 input:focus,select:focus{outline:3px solid rgba(232,147,12,.45);border-color:var(--gold)}
-.result{font-size:19px;background:linear-gradient(135deg,#e7f7f0,#fff4d9);border:2.5px dashed var(--jade);border-radius:18px;padding:20px 22px;margin:22px 0}
+.result{font-size:19px;background:linear-gradient(135deg,#d3f2e2,#ffe9b8);border:2.5px dashed var(--jade);border-radius:18px;padding:20px 22px;margin:22px 0}
 .big{font-size:40px;font-weight:900;color:var(--red)}
 .checklist{list-style:none;padding:0}.checklist li{padding:8px 0;border-bottom:1.5px solid var(--line)}
 .checklist input{width:auto;margin-right:10px;transform:scale(1.3);accent-color:var(--red)}
@@ -101,11 +107,11 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:7px 0;font-size:14
 .fbase{max-width:1160px;margin:auto;padding:0 18px 34px;font-size:13.5px;color:#bda8e0}
 .crumb{font-size:14px;color:var(--muted)}
 .updated{font-size:14px;color:var(--muted)}
-.byline{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px;color:#43365e;background:#fff;border:2px solid #f3e2c7;border-radius:999px;padding:9px 18px;margin:16px 0 22px}
+.byline{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px;color:#43365e;background:#fff;border:2px solid #efe6f7;border-radius:999px;padding:9px 18px;margin:16px 0 22px}
 .byline b{color:var(--red)}
-.tldr{background:linear-gradient(120deg,#fff,#fff4d9);border:2.5px solid var(--gold);padding:18px 22px;border-radius:20px;margin:0 0 26px;font-size:18px;box-shadow:8px 8px 0 rgba(232,147,12,.35)}
+.tldr{background:linear-gradient(120deg,#fff,#ffe9b8);border:2.5px solid var(--gold);padding:18px 22px;border-radius:20px;margin:0 0 26px;font-size:18px;box-shadow:8px 8px 0 rgba(232,147,12,.35)}
 .tldr b:first-child{text-transform:uppercase;letter-spacing:1.5px;font-size:12.5px;color:var(--red);display:block;margin-bottom:5px}
-.disclosure{font-size:14px;color:#43365e;background:#f0eaff;border:2px solid #d9c8ff;border-radius:16px;padding:14px 18px;margin:28px 0}
+.disclosure{font-size:14px;color:#43365e;background:#e2d4ff;border:2px solid #d9c8ff;border-radius:16px;padding:14px 18px;margin:28px 0}
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center;padding:44px 0 30px;position:relative}
 .hero .kicker{display:inline-block;background:var(--jade);color:#fff;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12.5px;padding:6px 14px;border-radius:999px;transform:rotate(-1.5deg);box-shadow:0 8px 18px rgba(6,122,94,.35)}
@@ -123,11 +129,11 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:7px 0;font-size:14
 .marquee span{padding:0 18px}
 @keyframes scroll{to{transform:translateX(-50%)}}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:26px 0}
-.stats div{padding:22px;border-radius:22px;color:#fff;box-shadow:0 16px 34px rgba(42,20,84,.25)}
-.stats div:nth-child(1){background:linear-gradient(140deg,#d92b1f,#f04e23);transform:rotate(-.6deg)}
-.stats div:nth-child(2){background:linear-gradient(140deg,#067a5e,#0a8fa3);transform:rotate(.6deg)}
-.stats div:nth-child(3){background:linear-gradient(140deg,#6d28d9,#c2187a);transform:rotate(-.6deg)}
-.stats div:nth-child(4){background:linear-gradient(140deg,#b45309,#e8930c);transform:rotate(.6deg)}
+.stats>div{padding:22px;border-radius:22px;color:#fff;box-shadow:0 16px 34px rgba(42,20,84,.25)}
+.stats>div:nth-child(1){background:linear-gradient(140deg,#d92b1f,#f04e23);transform:rotate(-.6deg)}
+.stats>div:nth-child(2){background:linear-gradient(140deg,#067a5e,#0a8fa3);transform:rotate(.6deg)}
+.stats>div:nth-child(3){background:linear-gradient(140deg,#6d28d9,#c2187a);transform:rotate(-.6deg)}
+.stats>div:nth-child(4){background:linear-gradient(140deg,#b45309,#e8930c);transform:rotate(.6deg)}
 .stats .n{font-family:var(--serif);font-size:42px;font-weight:800;line-height:1.05;color:#fff}
 .stats .l{font-size:14px;color:rgba(255,255,255,.94);margin-top:6px}
 .photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0}
@@ -174,6 +180,10 @@ BANNERS = [
  ("/tools/", "huaqiangbei", "Electronics market stalls glowing with gadgets", "Free planning tools"),
  ("/policy/", "shanghai-neon", "Shanghai shopping street glowing at dusk", "Policy, explained plainly"),
  ("/blog/", "haul-suitcase", "Open suitcase packed with a China shopping haul", "From the blog"),
+ ("/field-guides/huaqiangbei", "huaqiangbei", "Huaqiangbei electronics market floors, Shenzhen", "Field guide · Huaqiangbei"),
+ ("/field-guides/", "market-treasures", "Colourful Chinese market stall with blind-box toys, silk and tea", "Field guides"),
+ ("/for-brands/", "shanghai-neon", "Shanghai shopping street glowing at dusk", "For brands"),
+ ("/newsletter/", "haul-suitcase", "Open suitcase packed with a China shopping haul", "Newsletter"),
  ("/pricing/", "market-treasures", "Market treasures: toys, silk, tea and lanterns", "Pricing"),
 ]
 def banner_for(slug):
@@ -198,6 +208,13 @@ def page(p):
     if p.get("schema")=="WebApplication":
         schema.update({"applicationCategory":"TravelApplication",
           "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}})
+    newsletter = ("<div class='card' style='border-top-color:var(--jade);background:linear-gradient(120deg,#d3f2e2,#fff 60%,#ffe9b8)'>"
+      "<h3>The Haul Letter — planned</h3><p>One email a month: new instant-refund stores, price checks, "
+      "city field notes and policy changes that affect shoppers. <strong>Not launched yet</strong> — "
+      "email <a href='mailto:hello@chinahaul.guide?subject=Haul%20Letter%20waitlist'>hello@chinahaul.guide</a> "
+      "to join the waitlist, or see the <a href='/newsletter/'>newsletter page</a>. No spam, no list-selling, ever.</p></div>")
+    if p["slug"] in ("/blog/","/field-guides/"):
+        p = dict(p); p["body"] = p["body"] + newsletter
     if p["slug"]=="/":
         schema = {"@context":"https://schema.org","@type":"WebSite","name":"ChinaHaul.guide",
           "url":BASE+"/","description":p["desc"],"inLanguage":"en","publisher":schema["publisher"]}
@@ -231,6 +248,13 @@ def page(p):
       "No affiliate links are live yet; when they are added they will be labelled and will not change our rankings "
       "(see <a href='/affiliate-disclosure/'>affiliate disclosure</a> and <a href='/editorial-policy/'>editorial policy</a>). "
       "Prices and policies change — verify before you travel or buy.</div>")
+    newsletter = ("<div class='card' style='border-top-color:var(--jade);background:linear-gradient(120deg,#d3f2e2,#fff 60%,#ffe9b8)'>"
+      "<h3>The Haul Letter — planned</h3><p>One email a month: new instant-refund stores, price checks, "
+      "city field notes and policy changes that affect shoppers. <strong>Not launched yet</strong> — "
+      "email <a href='mailto:hello@chinahaul.guide?subject=Haul%20Letter%20waitlist'>hello@chinahaul.guide</a> "
+      "to join the waitlist, or see the <a href='/newsletter/'>newsletter page</a>. No spam, no list-selling, ever.</p></div>")
+    if p["slug"] in ("/blog/","/field-guides/"):
+        p = dict(p); p["body"] = p["body"] + newsletter
     if p["slug"]=="/":
         head = ("<div class='hero reveal'><div><p class='kicker'>The independent China shopping guide</p>"
           f"<h1>{esc(p['h1']).replace('China haul', chr(60)+'span class='+chr(34)+'hl'+chr(34)+chr(62)+'China haul'+chr(60)+'/span'+chr(62))}</h1><p class='sub'>{p['sub']}</p>"
@@ -255,7 +279,7 @@ def page(p):
           "<figure><img src='/assets/shanghai-neon-900.webp' alt='Shanghai shopping street glowing with neon at dusk' loading='lazy' decoding='async'><figcaption>Shanghai after dark</figcaption></figure>"
           "<figure><img src='/assets/huaqiangbei-900.webp' alt='Huaqiangbei electronics market, Shenzhen' loading='lazy' decoding='async'><figcaption>Huaqiangbei, Shenzhen</figcaption></figure>"
           "<figure><img src='/assets/market-treasures-900.webp' alt='Market stall with blind-box toys, silk, tea and lanterns' loading='lazy' decoding='async'><figcaption>Market treasures</figcaption></figure></div>")
-        main_html = head + byline + stats + strip + p["body"] + faq_html + disclosure
+        main_html = head + byline + stats + strip + p["body"] + newsletter + faq_html + disclosure
     else:
         main_html = (crumb + banner_for(p["slug"]) + f"<h1>{esc(p['h1'])}</h1>" + byline + tldr + p["body"]
                      + faq_html + disclosure)
@@ -322,7 +346,7 @@ dict(slug="/affiliate-disclosure/", schema="WebPage",
 ]
 
 def main():
-    pages = CORE + POLICY + CITIES + CATEGORIES + BLOG + TRUST
+    pages = CORE + POLICY + CITIES + CATEGORIES + BLOG + FIELD + TRUST
     slugs = [p["slug"] for p in pages]
     assert len(slugs) == len(set(slugs)), "duplicate slug"
     if os.path.isdir(SITE): shutil.rmtree(SITE)
