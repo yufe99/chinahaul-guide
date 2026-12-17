@@ -47,7 +47,7 @@ FOOTER = [
    ("Shipping your haul home","/field-guides/shipping-shopping-home-from-china/"),
    ("$100 / $300 / $1,000 hauls","/field-guides/budget-haul-examples/"),
    ("One-day shopping routes","/field-guides/one-day-shopping-itineraries/")]),
- ("Site",[("Blog","/blog/"),("Pricing","/pricing/"),("For brands","/for-brands/"),("Newsletter","/newsletter/"),("About","/about/"),
+ ("Site",[("Blog","/blog/"),("Pricing","/pricing/"),("Account","/account/"),("Haul Pass pack","/pass/"),("For brands","/for-brands/"),("Newsletter","/newsletter/"),("About","/about/"),
    ("Contact","/contact/"),("Terms","/terms/"),("Privacy","/privacy/"),
    ("Refund policy","/refund-policy/"),("Editorial policy","/editorial-policy/"),("Affiliate disclosure","/affiliate-disclosure/"),("Sitemap","/sitemap.xml")]),
 ]
@@ -63,6 +63,8 @@ header{position:sticky;top:0;z-index:20;background:linear-gradient(92deg,#2a1454
 nav{display:flex;gap:8px;flex-wrap:wrap;font-size:15px;margin-left:auto}
 nav a{color:#fff;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);font-weight:600}
 nav a:hover{background:#ffc53d;color:#2a1454;text-decoration:none}
+#account-slot a{background:#ffc53d;color:#2a1454;border-color:#ffc53d}
+#account-slot a:hover{background:#fff;color:#b91c1c}
 main{max-width:880px;margin:auto;padding:30px 18px 60px;position:relative}
 main.wide{max-width:1160px}
 h1{font-family:var(--serif);font-size:48px;font-weight:700;line-height:1.08;margin:14px 0 16px;letter-spacing:-.5px}
@@ -215,6 +217,14 @@ def page(p):
       "to join the waitlist, or see the <a href='/newsletter/'>newsletter page</a>. No spam, no list-selling, ever.</p></div>")
     if p["slug"] in ("/blog/","/field-guides/"):
         p = dict(p); p["body"] = p["body"] + newsletter
+    if p["slug"].startswith("/field-guides/"):
+        p = dict(p); p["body"] = p["body"] + (
+          "<div class='card' style='border-top-color:var(--gold);background:linear-gradient(120deg,#ffe9b8,#fff 60%,#fbd3e7)'>"
+          "<span class='tag'>Haul Pass · $14.99 / 45 days</span><h3>Take the printable pack</h3>"
+          "<p>This guide stays free. The Haul Pass premium pack adds printable field-guide checklists, "
+          "one-day itinerary print sheets, a tax-refund form checklist with tracker template and a "
+          "China-vs-home price-check worksheet — one payment, no auto-renewal, 14-day refund while unused.</p>"
+          "<p><a class='btn' href='/pricing/'>See pricing</a> <a class='btn ghost' href='/pass/'>Preview the pack</a></p></div>")
     if p["slug"]=="/":
         schema = {"@context":"https://schema.org","@type":"WebSite","name":"ChinaHaul.guide",
           "url":BASE+"/","description":p["desc"],"inLanguage":"en","publisher":schema["publisher"]}
@@ -295,11 +305,12 @@ def page(p):
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.svg">
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="manifest" href="/manifest.json">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
-<header><div class="hwrap"><a class="logo" href="/">China<span>Haul</span>.guide</a><nav>{nav}</nav></div></header>
+<header><div class="hwrap"><a class="logo" href="/">China<span>Haul</span>.guide</a><nav>{nav}<span id="account-slot"></span></nav></div></header>
 <main{wide}>{main_html}
 <p class="updated">Last updated {UPDATED}. Prices and policies change — check the official source before you rely on a figure.</p>
-</main>{footer_html()}</body></html>"""
+</main>{footer_html()}<script src="/assets/account.js" defer></script></body></html>"""
 
 TRUST = [
 dict(slug="/editorial-policy/", schema="WebPage",
@@ -339,7 +350,7 @@ dict(slug="/affiliate-disclosure/", schema="WebPage",
 <li>Affiliate links will be labelled where they appear, not only on this page.</li>
 <li>Commissions will not change guide rankings, city recommendations or price reporting.</li>
 <li>We will not link to counterfeit or replica sellers or agents, at any commission rate.</li>
-<li>Planned paid features (the 45-day Haul Pass and consults) are described on the <a href="/pricing/">pricing page</a> and are not on sale until checkout exists.</li>
+<li>The 45-day Haul Pass ($14.99, one payment, no auto-renewal) is described on the <a href="/pricing/">pricing page</a>; checkout opens after payment review. Consults remain planned.</li>
 </ul>
 <p>Questions: hello@chinahaul.guide. See also our <a href="/editorial-policy/">editorial policy</a>.</p>
 """),
@@ -366,7 +377,7 @@ def main():
       "og-categories.svg":("What to buy in China","Electronics · C-beauty · fashion · collectibles"),
       "og-policy.svg":("Policy explained","Visa-free entry · tax refunds · payments"),
       "og-blog.svg":("China haul blog","Long-tail guides for shoppers"),
-      "og-pricing.svg":("Pricing","Free today · Haul Pass coming soon")}
+      "og-pricing.svg":("Pricing","Free guides · Haul Pass $14.99 / 45 days")}
     for fname,(t,sub) in og_titles.items():
         svg = ("<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'>"
           "<rect width='1200' height='630' fill='#f8f5ef'/>"
@@ -388,6 +399,98 @@ def main():
     open(os.path.join(SITE,"404.html"),"w").write(page(nf).replace(
       'content="index, follow"','content="noindex, follow"').replace(
       f'<link rel="canonical" href="{BASE}/404.html">',''))
+    # Account + premium pack pages: noindex, excluded from sitemap.
+    account_body = """
+<div id="account-box"><p>Checking your sign-in…</p></div>
+<script>
+(function(){
+  var box=document.getElementById('account-box');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  var params=new URLSearchParams(location.search);
+  function render(me,cfg){
+    if(me&&me.signedIn){
+      var until=me.pass_until_iso?me.pass_until_iso.slice(0,10):'';
+      box.innerHTML='<div class="card"><h3>'+esc(me.name||me.email)+'</h3>'
+        +'<p>'+esc(me.email)+'</p>'
+        +'<p><strong>Plan:</strong> '+(me.plan==='haul-pass'
+            ?'Haul Pass — active to '+until+' ('+me.pass_days_left+' days left, no auto-renewal)'
+            :'Free — all guides and tools, no account needed')+'</p>'
+        +(me.plan==='haul-pass'
+            ?'<p><a class="btn" href="/pass/">Open the premium pack</a></p>'
+            :'<p><a class="btn" href="/pricing/">Get the Haul Pass — $14.99 / 45 days</a></p>')
+        +'<p><a href="/api/auth/logout">Sign out</a></p></div>';
+    }else if(cfg&&cfg.sign_in_ready){
+      box.innerHTML='<div class="card"><h3>Sign in</h3><p>Sign in with Google to buy the Haul Pass ($14.99, 45 days, one payment, no auto-renewal) and open the premium pack. Guides and tools need no account.</p>'
+        +'<p><a class="btn" href="/api/auth/google/start?returnTo=/account/">Sign in with Google</a></p></div>';
+    }else{
+      box.innerHTML='<div class="card"><h3>Sign-in is in setup</h3><p>Google sign-in and Haul Pass checkout ($14.99, 45 days, one payment, no auto-renewal) are being set up and will open after payment review. Nothing is charged today, and every guide and tool on this site is free without an account.</p>'
+        +'<p><a class="btn" href="/pricing/">See pricing</a> <a class="btn ghost" href="/tools/">Use the free tools</a></p></div>';
+    }
+  }
+  Promise.all([
+    fetch('/api/auth/config').then(function(r){return r.json();}).catch(function(){return{};}),
+    fetch('/api/auth/me').then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
+  ]).then(function(res){
+    var cfg=res[0],me=res[1];
+    if(params.get('waffo_success')&&me&&me.signedIn){
+      box.innerHTML='<p>Payment received — confirming your Haul Pass…</p>';
+      fetch('/api/pay/reconcile').then(function(){return fetch('/api/auth/me');})
+        .then(function(r){return r.ok?r.json():me;})
+        .then(function(me2){render(me2,cfg);
+          if(me2&&me2.plan!=='haul-pass'){box.innerHTML+='<p class="note">If you just paid and the pass is not showing yet, the payment confirmation may still be in flight — reload in a minute, or email hello@chinahaul.guide with your order id.</p>';}});
+    }else{render(me,cfg);}
+  });
+})();
+</script>
+"""
+    pass_body = """
+<div id="pass-box"><p>Checking your Haul Pass…</p></div>
+<script>
+(function(){
+  var box=document.getElementById('pass-box');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  var teaser='<div class="card"><span class="tag">Haul Pass · $14.99 / 45 days</span>'
+    +'<h3>The premium pack</h3><ul>'
+    +'<li>Printable field-guide checklists (Huaqiangbei, Yiwu, Guangzhou, silk/pearl/jade checks)</li>'
+    +'<li>One-day itinerary print sheets for six cities</li>'
+    +'<li>Tax-refund form checklist and tracker template</li>'
+    +'<li>China-vs-home price-check worksheet</li></ul>'
+    +'<p>One payment, no auto-renewal, 14-day refund while unused. All published guides and tools stay free.</p>'
+    +'<p><a class="btn" href="/pricing/">See pricing</a> <a class="btn ghost" href="/account/">Sign in</a></p></div>';
+  fetch('/api/pass/content').then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+  .then(function(res){
+    if(res.ok&&res.d.pack){
+      var html='<p><strong>Haul Pass active</strong> to '+esc((res.d.pass_until_iso||'').slice(0,10))
+        +' ('+res.d.pass_days_left+' days left, no auto-renewal).</p>';
+      res.d.pack.sections.forEach(function(sec){
+        html+='<div class="card"><h3>'+esc(sec.title)+'</h3><ul class="checklist">'
+          +sec.items.map(function(i){return '<li><input type="checkbox">'+esc(i)+'</li>';}).join('')
+          +'</ul></div>';
+      });
+      html+='<p class="noprint"><button class="btn" onclick="window.print()">Print the pack</button></p>';
+      box.innerHTML=html;
+    }else{box.innerHTML=teaser;}
+  }).catch(function(){box.innerHTML=teaser;});
+})();
+</script>
+"""
+    for slug,title,desc,h1,sub,body in [
+      ("/account/","Your account — ChinaHaul.guide","Sign in with Google, see your plan and Haul Pass expiry.","Your account","Plan, expiry and premium pack in one place.",account_body),
+      ("/pass/","Haul Pass premium pack — ChinaHaul.guide","Printable checklists, itinerary sheets, refund tracker and price worksheet for Haul Pass holders.","Haul Pass premium pack","$14.99 for 45 days, one payment, no auto-renewal.",pass_body)]:
+        pg=dict(slug=slug,title=title,desc=desc,h1=h1,sub=sub,body=body,
+                crumb=[("Home","/"),(h1,"")])
+        d=os.path.join(SITE,slug.strip("/")); os.makedirs(d,exist_ok=True)
+        open(os.path.join(d,"index.html"),"w").write(page(pg).replace(
+          'content="index, follow"','content="noindex, follow"').replace(
+          f'<link rel="canonical" href="{BASE}{slug}">',''))
+    # Pages Functions + config + frontend account script + manifest.
+    # Source lives at repo root because site/ is rebuilt from scratch.
+    if os.path.isdir(os.path.join(ROOT,"functions")):
+        shutil.copytree(os.path.join(ROOT,"functions"),os.path.join(SITE,"functions"))
+    for src,dst in [(os.path.join(ROOT,"wrangler.toml"),os.path.join(SITE,"wrangler.toml")),
+                    (os.path.join(ROOT,"static_extra","account.js"),os.path.join(SITE,"assets","account.js")),
+                    (os.path.join(ROOT,"static_extra","manifest.json"),os.path.join(SITE,"manifest.json"))]:
+        if os.path.isfile(src): shutil.copy(src,dst)
     urls = "".join(f"<url><loc>{BASE}{s}</loc><lastmod>{UPDATED}</lastmod></url>\n" for s in slugs)
     open(os.path.join(SITE,"sitemap.xml"),"w").write(
       '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls+"</urlset>\n")
