@@ -1,7 +1,7 @@
 // ChinaHaul.guide account header + pricing checkout wiring.
-// Degrades honestly: sign-in shows a planned state until Google OAuth
-// is configured; the buy button stays disabled until /api/pay/status
-// reports ready (test checkout -> audit -> production sequence).
+// Degrades honestly: if Google OAuth or checkout is unavailable,
+// the UI says so temporarily; the buy button stays disabled until
+// /api/pay/status reports ready. Checkout is live in production.
 (function () {
   "use strict";
   var slot = document.getElementById("account-slot");
@@ -15,7 +15,7 @@
       slot.innerHTML = '<a href="/api/auth/google/start?returnTo=' +
         encodeURIComponent(location.pathname) + '">Sign in</a>';
     } else {
-      slot.innerHTML = '<a href="/account/" title="Google sign-in is in setup">Sign in</a>';
+      slot.innerHTML = '<a href="/account/" title="Google sign-in is temporarily unavailable">Sign in</a>';
     }
   }
   function renderSignedIn(me) {
@@ -50,13 +50,12 @@
       if (st.ready) {
         buy.disabled = false;
         buy.textContent = "Buy Haul Pass — $14.99";
-        if (note) note.textContent = st.test_mode
-          ? "Checkout is in test mode (owner only) while we complete payment review."
-          : "One payment, 45 days, no auto-renewal. 14-day refund while unused.";
+        if (note) note.textContent =
+          "One payment, 45 days, no auto-renewal. 14-day refund while unused.";
       } else if (note) {
-        note.textContent = "Checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Everything else on this site is free today.";
+        note.textContent = "Checkout is temporarily unavailable. Everything else on this site is free today. Please try again later or email hello@chinahaul.guide.";
       }
-    }).catch(function () { /* stays disabled with planned copy */ });
+    }).catch(function () { /* stays disabled with the production copy above */ });
     buy.addEventListener("click", function () {
       buy.disabled = true;
       fetch("/api/waffo/checkout", { method: "POST", headers: { "content-type": "application/json" },
@@ -68,8 +67,8 @@
             location.href = "/api/auth/google/start?returnTo=/pricing/"; return;
           }
           buy.disabled = false;
-          if (note) note.textContent = "Checkout is not open yet (" + (res.d.error || "setup") +
-            "). Nothing was charged.";
+          if (note) note.textContent = "Checkout could not be completed (" + (res.d.error || "setup") +
+            "). Nothing was charged. Please try again later or email hello@chinahaul.guide.";
         }).catch(function () { buy.disabled = false; });
     });
   }
