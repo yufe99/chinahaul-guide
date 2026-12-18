@@ -30,7 +30,7 @@ dict(slug="/", wide=True, schema="WebSite",
 <p>Chinese brands, mostly. One dated comparison (official stores, checked 11 September 2026) put a DJI Osmo Pocket 3 at ¥2,399 in China versus US$439 in the US — about 24% more abroad before any refund. Songmont bags were reported 28–66% more expensive outside China. Imported Western brands are often the same price or more, and an iPhone can be cheaper at home. Our <a href="/categories/">category guides</a> separate the real gaps from the hype, and the <a href="/blog/">blog</a> tracks the long-tail questions — instant-refund stores by city, personal-shopper costs, what not to bring home.</p>
 <div class="note"><strong>Honest numbers policy.</strong> You will see claims that #ChinaHaul passed 100 million TikTok views. That figure comes from secondary reporting and cannot be audited, so we do not size anything on it. Figures on this site carry a date and a source type — official statistic, dated price check, or labelled estimate.</div>
 <h2>Haul Pass — $14.99 for 45 days</h2>
-<p>The 45-day Haul Pass ($14.99, one payment, no auto-renewal): printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. Checkout is <strong>in test mode (owner only) while we complete payment review; public sales open after approval</strong> — see <a href="/pricing/">pricing</a> for exactly what is free today and what the pass includes. Everything on this page works without paying anything, and nothing already published will be paywalled.</p>
+<p>The 45-day Haul Pass ($14.99, one payment, no auto-renewal): printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. Checkout is <strong>live</strong> — see <a href="/pricing/">pricing</a> for exactly what is free today and what the pass includes. Everything on this page works without paying anything, and nothing already published will be paywalled.</p>
 <h2>More on the way</h2>
 <p>Planned expansion: instant-refund store maps by city, a China-vs-home price database for repeat buyers and creators, and personal-shopper matching. If you want one of those first, tell us at hello@chinahaul.guide.</p>
 """,
@@ -210,9 +210,9 @@ document.getElementById('country').addEventListener('input',check);
 
 dict(slug="/pricing/", schema="WebPage",
  title="Pricing: Free Tools and the 45-Day Haul Pass",
- desc="ChinaHaul.guide guides and tools are free. The 45-day Haul Pass is $14.99, one payment, no auto-renewal — checkout is in test mode (owner only) during payment review.",
+ desc="ChinaHaul.guide guides and tools are free. The 45-day Haul Pass is $14.99, one payment, no auto-renewal, with a 14-day refund while unused.",
  h1="Pricing",
- sub="Guides and tools are free, no account needed. The Haul Pass is $14.99 for 45 days, one payment, no auto-renewal — checkout is in test mode (owner only) while we complete payment review.",
+ sub="Guides and tools are free, no account needed. The Haul Pass is $14.99 for 45 days, one payment, no auto-renewal, with a 14-day refund while unused.",
  crumb=[("Home","/"),("Pricing","")],
  body="""
 <div class="price-grid">
@@ -228,8 +228,8 @@ dict(slug="/pricing/", schema="WebPage",
 <li>China-vs-home price-check worksheet</li>
 <li>45 days from payment; buying again stacks another 45 days</li>
 <li>14-day refund while unused</li></ul>
-<p><button class="btn" id="haul-pass-buy" disabled>Not on sale yet</button></p>
-<p id="haul-pass-status">Checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Everything else on this site is free today.</p>
+<p><button class="btn" id="haul-pass-buy" disabled>Buy Haul Pass — $14.99</button></p>
+<p id="haul-pass-status">One payment, 45 days, no auto-renewal. 14-day refund while unused. Everything else on this site is free today.</p>
 <p>Sign in with Google, pay once, and the premium pack opens on your account page. No subscription and no auto-renewal — because a haul is one trip, not a lifestyle.</p></div>
 <div class="card"><span class="tag">Planned</span><h3>Consult &amp; lead-gen</h3>
 <p class="price">$29 <small>planned consult</small></p>
@@ -241,7 +241,7 @@ dict(slug="/pricing/", schema="WebPage",
 <p>Three ways, in the open. First, affiliate links to services travellers already need — eSIMs, attraction tickets, hotels — once those accounts exist; today there are no affiliate links on the site, and any future ones will be labelled. Second, the one-off Haul Pass above. Third, referral fees from vetted personal shoppers, guides and proxy agents. We do not sell counterfeit goods, replica spreadsheets or agent links for them, and we do not take payment for rankings in our guides.</p>
 <p>Why not a monthly subscription? Because comparable travel products show visitors prefer a trip pass, and a one-time tourist has no reason to renew. A true recurring tier only makes sense for repeat proxy buyers, creators and resellers who need price and restock alerts — that is a possible later tier, not today's offer.</p>
 """,
- faq=[("Can I buy the Haul Pass now?","Checkout is in test mode (owner only) while we complete payment review; public sales open after approval and no public payment is taken until then. The free tools and guides are fully usable today."),
+ faq=[("Can I buy the Haul Pass now?","Yes. Sign in with Google and buy the Haul Pass for $14.99 — one payment for 45 days, no auto-renewal, with a 14-day refund while unused. The free tools and guides are fully usable without buying anything."),
       ("What does the Haul Pass include?","45 days of the premium pack for $14.99, one payment: printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. All published guides and tools stay free."),
       ("What is the refund policy?","14 days from purchase while the pass is unused (the premium pack has not been opened). See the refund policy page."),
       ("Will the Haul Pass auto-renew?","No. It is one payment of $14.99 for 45 days, with no auto-renewal and nothing to cancel."),
@@ -258,7 +258,7 @@ dict(slug="/about/", schema="AboutPage",
 <p>Our editorial rules are simple. Policy facts cite the official announcement and its date. Prices carry the date they were checked and the store type they came from. Estimates are labelled estimates. Social-media view counts that cannot be audited — including the widely quoted 100-million-plus TikTok figure — are reported as claims, not used as evidence. When a category is not cheaper in China, we say so.</p>
 <p>We are not affiliated with the Chinese government, any retailer, any shopping agent or any brand named here. Brand names appear because shoppers search for them; naming a brand is not an endorsement and not a partnership.</p>
 <h2>What is live and what is planned</h2>
-<p>Live today: free tools, policy explainers, city and category guides, field guides, a growing blog and optional Google sign-in. The $14.99 45-day Haul Pass checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Planned: consults, personal-shopper referrals and labelled affiliate links. Planned features are marked planned everywhere they appear, including in our terms.</p>
+<p>Live today: free tools, policy explainers, city and category guides, field guides, a growing blog and optional Google sign-in. The $14.99 45-day Haul Pass is on sale now (one payment, no auto-renewal, 14-day refund while unused). Planned: consults, personal-shopper referrals and labelled affiliate links. Planned features are marked planned everywhere they appear, including in our terms.</p>
 <p>Corrections are welcome at hello@chinahaul.guide — especially dated price checks and policy changes we have missed.</p>
 """),
 
@@ -289,9 +289,9 @@ dict(slug="/terms/", schema="WebPage",
 <h2>Free features</h2>
 <p>The tools and guides on this site are free and require no account. Google sign-in is optional and only needed for the Haul Pass premium pack.</p>
 <h2>Haul Pass</h2>
-<p>The Haul Pass is a digital premium pack: printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. It costs <strong>$14.99 as a single payment for 45 days</strong> of access from payment (buying again stacks another 45 days). It is <strong>not a subscription and does not auto-renew</strong>; there is nothing to cancel. Checkout is currently in test mode (owner only) while we complete payment review; public sales open after approval, and no public payment is taken until then. Payment is processed by our payment provider (Waffo); card details are entered on their checkout, never on this site. Refunds follow our <a href="/refund-policy/">refund policy</a> (14 days while unused). Paid consults, personal-shopper referrals and affiliate links remain planned features and are not offered today.</p>
+<p>The Haul Pass is a digital premium pack: printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. It costs <strong>$14.99 as a single payment for 45 days</strong> of access from payment (buying again stacks another 45 days). It is <strong>not a subscription and does not auto-renew</strong>; there is nothing to cancel. Checkout is live: sign in with Google and pay once to activate the pass on your account. Payment is processed by our payment provider (Waffo); card details are entered on their checkout, never on this site. Refunds follow our <a href="/refund-policy/">refund policy</a> (14 days while unused). Paid consults, personal-shopper referrals and affiliate links remain planned features and are not offered today.</p>
 <h2>Acceptable use</h2>
-<p>Do not scrape the site at a rate that degrades it for others, misrepresent our content as official guidance, or use the site to facilitate counterfeit trade or customs evasion. Short quotations with attribution and a link are welcome.</p>
+<p>Do not scrape the site at a rate that degrades it for others, misrepresent our content as official guidance, or use the site to facilitate counterfeit trade or customs evasion. Short quotations with attribution and a link are welcome. If you violate this section, we may suspend or terminate your account and Haul Pass access without refund, block your access to the site, and report unlawful activity to the relevant authorities.</p>
 <h2>Liability</h2>
 <p>To the maximum extent permitted by law, we are not liable for losses arising from reliance on dated information, third-party services, or decisions made by border, customs, retail or refund authorities. Nothing in these terms limits liability that cannot be limited by law.</p>
 <h2>Contact</h2>
@@ -308,7 +308,7 @@ dict(slug="/privacy/", schema="WebPage",
 <h2>What we collect today</h2>
 <p>The calculators, checklist generator and visa checker run entirely in your browser. Inputs you type into them are not sent to us or stored by us. There is no contact form on this site.</p>
 <h2>Accounts and payments</h2>
-<p>Sign-in is optional and uses Google: if you sign in we store your email address, display name and avatar URL, plus your Haul Pass entitlement (plan and expiry) so the premium pack can open on your account page. A signed session cookie keeps you signed in for up to 30 days. Haul Pass payment ($14.99, one payment, 45 days, no auto-renewal) is processed by Waffo on their hosted checkout; we never see or store your card details. We store the order record (email, amount, status) to credit and support your pass. Checkout is currently in test mode (owner only) while we complete payment review; no public payment is taken until public sales open after approval.</p>
+<p>Sign-in is optional and uses Google: if you sign in we store your email address, display name and avatar URL, plus your Haul Pass entitlement (plan and expiry) so the premium pack can open on your account page. A signed session cookie keeps you signed in for up to 30 days. Haul Pass payment ($14.99, one payment, 45 days, no auto-renewal) is processed by Waffo on their hosted checkout; we never see or store your card details. We store the order record (email, amount, status) to credit and support your pass.</p>
 <p>Our hosting provider necessarily processes standard server logs (IP address, browser type, pages requested, timestamps) to serve and secure the site. If you email hello@chinahaul.guide, we receive your email address and whatever you include, and use it only to reply and to keep a record of corrections or partnership discussions.</p>
 <h2>Analytics and cookies</h2>
 <p>We use Google Analytics 4 and Microsoft Clarity to understand which guides are useful and where pages are confusing. These services set cookies and process usage data such as pages viewed, approximate location, device and browser type, referring site, and — for Clarity — aggregated interaction data such as clicks, scrolling and heatmaps/session replays with sensitive fields masked. This data is processed by Google and Microsoft under their own privacy policies. We use it only in aggregate to improve the guides; we do not use it to identify individual readers. You can block or delete these cookies in your browser, or use Google's analytics opt-out tools, and the guides and tools will still work. Affiliate links are not live yet; when they are added they will be labelled where they appear.</p>
@@ -320,12 +320,12 @@ dict(slug="/privacy/", schema="WebPage",
 
 dict(slug="/refund-policy/", schema="WebPage",
  title="Refund Policy — ChinaHaul.guide",
- desc="Haul Pass refund policy: $14.99 for 45 days, 14-day refund while unused, no auto-renewal. Checkout is in test mode (owner only) during payment review.",
+ desc="Haul Pass refund policy: $14.99 for 45 days, 14-day refund while unused, no auto-renewal.",
  h1="Refund policy",
  sub="$14.99, 45 days, one payment — and a plain 14-day refund while unused.",
  crumb=[("Home","/"),("Refund policy","")],
  body="""
-<p>The Haul Pass costs $14.99 as a single payment for 45 days of premium-pack access. It does not auto-renew, so there is no renewal charge to refund and nothing to cancel. Checkout is currently in test mode (owner only) while we complete payment review; public sales open after approval, and no public payment is taken until then.</p>
+<p>The Haul Pass costs $14.99 as a single payment for 45 days of premium-pack access. It does not auto-renew, so there is no renewal charge to refund and nothing to cancel.</p>
 <h2>14-day refund while unused</h2>
 <p>If you buy a Haul Pass and do not open the premium pack, you can request a full refund within <strong>14 days of purchase</strong> by emailing hello@chinahaul.guide from your account email. Once the premium pack has been opened the pass counts as used and refunds are at our discretion, except where consumer law gives you a stronger right — in which case the law wins. Approved refunds go back through the original payment method via Waffo, and pass access ends when the refund is issued.</p>
 <h2>Third-party purchases</h2>
