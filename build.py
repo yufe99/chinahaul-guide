@@ -356,7 +356,7 @@ dict(slug="/affiliate-disclosure/", schema="WebPage",
 <li>Affiliate links will be labelled where they appear, not only on this page.</li>
 <li>Commissions will not change guide rankings, city recommendations or price reporting.</li>
 <li>We will not link to counterfeit or replica sellers or agents, at any commission rate.</li>
-<li>The 45-day Haul Pass ($14.99, one payment, no auto-renewal) is described on the <a href="/pricing/">pricing page</a>; checkout is in test mode (owner only) while we complete payment review; public sales open after approval. Consults remain planned.</li>
+<li>The 45-day Haul Pass ($14.99, one payment, no auto-renewal) is described on the <a href="/pricing/">pricing page</a>; checkout is live. Consults remain planned.</li>
 </ul>
 <p>Questions: hello@chinahaul.guide. See also our <a href="/editorial-policy/">editorial policy</a>.</p>
 """),
@@ -429,7 +429,7 @@ def main():
       box.innerHTML='<div class="card"><h3>Sign in</h3><p>Sign in with Google to buy the Haul Pass ($14.99, 45 days, one payment, no auto-renewal) and open the premium pack. Guides and tools need no account.</p>'
         +'<p><a class="btn" href="/api/auth/google/start?returnTo=/account/">Sign in with Google</a></p></div>';
     }else{
-      box.innerHTML='<div class="card"><h3>Sign-in is in setup</h3><p>Google sign-in and Haul Pass checkout ($14.99, 45 days, one payment, no auto-renewal) are being set up and will open after payment review. Nothing is charged today, and every guide and tool on this site is free without an account.</p>'
+      box.innerHTML='<div class="card"><h3>Sign-in is temporarily unavailable</h3><p>Google sign-in is temporarily unavailable, so Haul Pass checkout ($14.99, 45 days, one payment, no auto-renewal) cannot be completed right now. Nothing has been charged, and every guide and tool on this site is free without an account. Please try again later or email hello@chinahaul.guide.</p>'
         +'<p><a class="btn" href="/pricing/">See pricing</a> <a class="btn ghost" href="/tools/">Use the free tools</a></p></div>';
     }
   }
