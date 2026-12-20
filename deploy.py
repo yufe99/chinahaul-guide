@@ -27,10 +27,9 @@ def call(method, url, payload=None):
         return e.code, json.loads(e.read().decode("utf-8", "replace") or "{}")
 
 # verify + ensure project
-status, out = call("GET", f"{API}/accounts/{ACCOUNT_ID}/pages/projects")
-assert out.get("success"), f"list projects failed HTTP {status}: {str(out)[:300]}"
-projects = {p["name"]: p for p in out.get("result", [])}
-print("existing projects:", ", ".join(sorted(projects)))
+status, out = call("GET", f"{API}/accounts/{ACCOUNT_ID}/pages/projects/{PROJECT}")
+projects = {PROJECT: out["result"]} if out.get("success") else {}
+print("project lookup HTTP", status)
 if PROJECT not in projects:
     status, out = call("POST", f"{API}/accounts/{ACCOUNT_ID}/pages/projects",
                        {"name": PROJECT, "production_branch": "main"})
