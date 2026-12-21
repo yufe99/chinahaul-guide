@@ -26,6 +26,7 @@ dict(slug="/categories/",
 <li><a href="/categories/dji-osmo-pocket-3-cheaper-in-china/">DJI Osmo Pocket 3</a> — ¥2,399 in China versus US$439 / £309 / A$599 in official stores checked 11 September 2026.</li>
 <li><a href="/categories/songmont-bags-cheaper-in-china/">Songmont bags</a> — reported 28–66% more expensive abroad.</li>
 <li><a href="/categories/is-iphone-cheaper-in-china/">iPhone</a> — often cheaper at home; the US price was about 10% below China in the comparison we cite.</li>
+<li><a href="/categories/is-flower-knows-cheaper-in-china/">Flower Knows</a> — domestic Tmall palette sampled at ¥129 versus US$38 overseas retail in December 2026 price checks.</li>
 <li><a href="/categories/are-western-brands-cheaper-in-china/">Western brands</a> — Nike and friends can be cheaper at home; check before you pack.</li>
 </ul>
 <h2>The refund that sweetens every category</h2>
@@ -459,5 +460,41 @@ dict(slug="/categories/are-western-brands-cheaper-in-china/",
        "It returns about 9% net in designated stores, which softens prices but rarely beats home pricing for imported brands. It works best on Chinese brands that are already cheaper."),
       ("What about very cheap Western luxury in markets?",
        "Assume counterfeit. Replicas risk seizure at home customs and carry unknown quality and safety. Buy Chinese brands from authorised stores instead.")]),
+
+dict(slug="/categories/is-flower-knows-cheaper-in-china/",
+ title="Is Flower Knows Cheaper in China? Prices, Flagship and What to Buy",
+ desc="Flower Knows (花知晓) in China versus overseas: sampled Tmall and international prices, the Shanghai flagship, authenticity checks, tax refund and packing.",
+ h1="Is Flower Knows cheaper in China?",
+ sub="Generally yes — China is the home market, with lower sampled prices and a wider range than overseas retail.",
+ crumb=[("Home","/"),("Categories","/categories/"),("Flower Knows cheaper in China?","")],
+ body="""
+<p>Yes, generally. Flower Knows — 花知晓, the fairytale-packaged C-beauty brand — prices for its home market first, and December 2026 price checks found the gap clearly: a Swan Ballet six-shade eyeshadow palette sampled at <strong>¥129 on the brand's Tmall flagship</strong> was listed at <strong>US$38 in overseas retail</strong>, roughly half the price at home before any tax refund. That is one sampled item, not a promise for every shade — the brand does not publish a complete China-versus-global price list, and collections differ by market — but the direction matches the wider <a href="/categories/c-beauty/">C-beauty</a> pattern: buy the Chinese brand in China.</p>
+<h2>What the comparison really includes</h2>
+<ul>
+<li><strong>Home-market pricing.</strong> Domestic Tmall and in-store prices are set in yuan for Chinese shoppers; overseas prices carry export distribution and retail markup. International-site items sampled in late 2026 mostly ran US$15–35.</li>
+<li><strong>Wider range.</strong> Domestic shelves carry collections, shades and gift sets that never reach overseas retail, plus gifts-with-purchase that change the effective price.</li>
+<li><strong>Shade-matching in person.</strong> Flower Knows blushes and palettes run cool-toned and pale by Western standards. Testing on your skin in store beats guessing from a listing photo.</li>
+<li><strong>No shipping gamble.</strong> You carry it home yourself — no agent fees, no weeks of waiting, no crushed embossed palette in a parcel.</li>
+</ul>
+<h2>Where to buy it</h2>
+<p>The brand's global flagship store sits at No. 520 Middle Huaihai Road in <a href="/cities/shanghai-shopping-guide/">Shanghai</a>, with store-exclusive merchandise — the single best Flower Knows stop on a trip. Elsewhere, look for authorised beauty counters and the brand's own channels; if you are ordering to a hotel, our <a href="/field-guides/how-to-buy-from-taobao/">Taobao buying guide</a> covers paying and delivery, and the official Tmall flagship (花知晓旗舰店) is the listing to trust. Avoid market stalls and suspiciously cheap social-media sellers: ornate packaging is easy to copy, and what goes on your skin should come from the brand. Check seals, batch codes and that the embossing and mirror finish match the counter samples.</p>
+<h2>Refund, customs and packing maths</h2>
+<p>Makeup baskets clear the ¥200 refund minimum easily. In a designated refund store, expect about 9% net back on most goods after the roughly 2% agency fee, under the rules since 27 April 2025, with goods unused and taken out within 90 days — estimate your basket in the <a href="/tools/china-tax-refund-calculator/">tax refund calculator</a> and read <a href="/policy/china-departure-tax-refund-explained/">the refund explainer</a>. Sealed cosmetics for personal use are normally straightforward at home customs; keep receipts and check <a href="/policy/customs-duty-bringing-goods-home/">customs guidance</a> for allowances. Pack pressed powders and palettes in your carry-on, cushioned, never loose in checked luggage — the packaging is half the product, and it does not survive baggage handling. Liquids follow the usual cabin limits.</p>
+<table>
+<tr><th>Factor</th><th>Buying in China</th><th>Buying overseas</th></tr>
+<tr><td>Sampled palette price</td><td>¥129 on Tmall flagship (Dec 2026 check)</td><td>US$38 overseas retail</td></tr>
+<tr><td>Range</td><td>Full domestic range, exclusives, gifts</td><td>Curated export collections</td></tr>
+<tr><td>Tax refund</td><td>About 9% net in designated stores</td><td>None</td></tr>
+<tr><td>Risk</td><td>Counterfeits outside official channels</td><td>Local consumer rights, easier returns</td></tr>
+</table>
+<h2>Pair it with the rest of the beauty haul</h2>
+<p>Flower Knows is the decorative end of <a href="/categories/c-beauty/">C-beauty</a>: add Judydoll contour, Into You lip muds and Florasis for the full spectrum, shade-matched in one afternoon. The contrast cases are <a href="/categories/is-iphone-cheaper-in-china/">iPhone</a> and <a href="/categories/are-western-brands-cheaper-in-china/">Western brands</a>, where home usually wins. Build the day around <a href="/cities/shanghai-shopping-guide/">Shanghai's shopping districts</a> and check the <a href="/blog/">blog</a> for current collection notes.</p>
+""",
+ faq=[("How much cheaper is Flower Knows in China?",
+       "In December 2026 price checks, a Swan Ballet palette sampled at ¥129 on the Tmall flagship listed at US$38 overseas — roughly half at home, before the roughly 9% tax refund. Exact gaps vary by item and collection."),
+      ("Where is the Flower Knows flagship store?",
+       "The global flagship is at No. 520 Middle Huaihai Road in Shanghai, with store-exclusive merchandise. Elsewhere, use authorised counters or the official Tmall flagship."),
+      ("Is cheap Flower Knows online genuine?",
+       "Only from the brand's official channels. Ornate packaging is easy to copy; avoid market stalls and unverified sellers, and check seals and batch codes.")]),
 
 ]
