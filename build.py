@@ -12,7 +12,7 @@ from content_field import FIELD
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
 BASE = "https://chinahaul.guide"
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-22"
 GA4_ID = "G-6B4NXXDETE"
 CLARITY_ID = "zuc4f93dqo"
 ANALYTICS = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
