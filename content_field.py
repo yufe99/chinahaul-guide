@@ -31,6 +31,8 @@ dict(slug="/field-guides/", schema="CollectionPage",
 <div class="card"><h3><a href="/tools/china-size-conversion-charts/">Size conversion charts</a></h3><p>Read the 175/92A tag, convert shoes by millimetres, stop buying one size too small.</p></div>
 <div class="card"><h3><a href="/field-guides/shipping-shopping-home-from-china/">Shipping your haul home</a></h3><p>SF, EMS and China Post compared, battery rules, and when a second suitcase beats a parcel.</p></div>
 <div class="card"><h3><a href="/field-guides/how-to-buy-from-taobao/">How to buy from Taobao</a></h3><p>Three routes for overseas buyers, payment reality, Chinese sizing, and the traps that eat the saving.</p></div>
+<div class="card"><h3><a href="/field-guides/china-shopping-agent/">China shopping agents</a></h3><p>Taobao, 1688, Weidian and Xianyu agents: fees, warehouse QC, consolidation and how to choose one safely.</p></div>
+<div class="card"><h3><a href="/field-guides/how-to-buy-from-1688/">How to buy from 1688</a></h3><p>Wholesale prices, MOQs and agent routes — when 1688 beats Taobao and when it traps small buyers.</p></div>
 <div class="card"><h3><a href="/field-guides/metro-to-market-route-cards/">Metro-to-market route cards</a></h3><p>Station, line and exit for every major market in this guide, on one page.</p></div>
 </div>
 <h2>Two rules before any field guide</h2>
@@ -937,6 +939,7 @@ dict(slug="/field-guides/how-to-buy-from-taobao/", schema="Article",
 <p>Choose an agent the way you would choose a freight forwarder: years in business, a public fee table, warehouse photos as standard, clear prohibited-items list, and payment by a method with buyer protection. Be aware that this industry churns — well-known agents have shut down before, stranding warehouse balances — so do not park large sums in an agent wallet, and do not leave parcels sitting in storage for months.</p>
 <p>Best for: clothes and shoes where sizing and quality checks matter, sellers who do not ship overseas, and multi-item hauls that justify consolidation.</p>
 
+<p>Choosing between agents, and what their fees really add up to, is covered in our <a href="/field-guides/china-shopping-agent/">China shopping agent guide</a>; if wholesale quantities tempt you, read <a href="/field-guides/how-to-buy-from-1688/">how to buy from 1688</a> before ordering.</p>
 <h2>Route 3: Order while you are in China</h2>
 <p>If a trip is already planned, this is the route with the fewest moving parts — and the one our other field guides assume. Set up payment before you land (see our <a href="/field-guides/payment-setup-walkthrough/">Alipay &amp; WeChat Pay setup walkthrough</a>), order to your hotel or a pickup locker early in the trip, and use the domestic 7-day no-reason return window while you are still there to use it. Hotel front desks routinely accept parcels; give the address in Chinese characters with your name and room number, and order in the first days, not the last — domestic delivery is fast, usually 1&ndash;4 days, but a delayed parcel and a fixed flight home do not negotiate. What does not fit in the suitcase can follow you via the options in our <a href="/field-guides/shipping-shopping-home-from-china/">shipping your haul home</a> guide, where an extra checked bag often beats parcel freight at 15&ndash;23 kg.</p>
 <p>Best for: anyone travelling anyway. You keep domestic prices, domestic returns, and zero agent fees; you spend suitcase space instead.</p>
@@ -981,5 +984,133 @@ dict(slug="/field-guides/how-to-buy-from-taobao/", schema="Article",
        "Chinese sizes are graded to smaller average measurements and many listings are cut slim. Ignore the S/M/L letter and buy against the seller's centimetre measurement table; our size conversion charts decode the GB/T tag code (for example 175/92A) and shoe sizes in millimetres."),
       ("Can I return a Taobao order from abroad?",
        "Practically, rarely. The 7-day no-reason return is domestic; cross-border return freight usually exceeds the refund. Treat overseas orders as final-sale, and use agent warehouse QC photos to reject wrong items while a domestic return is still cheap.")]),
+
+dict(slug="/field-guides/china-shopping-agent/", schema="Article",
+ title="China Shopping Agent Guide: Taobao & 1688 Agents, Fees and QC",
+ desc="How China shopping agents work for Taobao, 1688, Weidian and Xianyu orders: service fees, warehouse QC photos, consolidation, freight maths, and how to choose an agent without losing your parcel or your balance.",
+ h1="China shopping agents, explained honestly",
+ sub="A Taobao agent, 1688 agent or general China shopping agent is a warehouse with a Chinese checkout attached. Used well, it unlocks sellers who never ship abroad. Used carelessly, freight and fees quietly cost more than the goods.",
+ crumb=[("Home","/"),("Field guides","/field-guides/"),("China shopping agent","")],
+ body="""
+<p>Most overseas buyers meet the agent model through Taobao: you paste a product link into the agent's website, pay the agent in your own currency, and the agent buys the item with a Chinese account, receives it at a warehouse in China, photographs it, stores it while your other orders arrive, then packs everything into one international parcel. The same model covers Tmall, <a href="/field-guides/how-to-buy-from-1688/">1688</a>, Weidian micro-stores and even second-hand listings on Xianyu — which is why searches for a Taobao agent, 1688 agent, Weidian agent and Xianyu agent all lead to the same handful of companies. This guide explains what you are actually paying for, where the money leaks, and how to pick an agent the way you would pick a freight forwarder. If you have not yet decided whether you need one at all, start with our <a href="/field-guides/how-to-buy-from-taobao/">guide to buying from Taobao outside China</a>, which compares agents against Taobao's official overseas shipping and ordering while you are in China.</p>
+
+<h2>What a shopping agent actually does</h2>
+<p>Strip away the marketing and an agent sells four services. First, <strong>domestic checkout</strong>: a Chinese account, Alipay and a mainland delivery address, so sellers who only ship inside China will accept the order. Second, <strong>receiving and quality control</strong>: warehouse staff open the parcel, check colour, size and obvious defects, and upload photos — some agents include basic photos free, others charge for detailed measurements or extra angles. Third, <strong>storage and consolidation</strong>: items from different sellers accumulate in your warehouse slot, typically with a free storage window measured in weeks to a few months, then get packed together so you pay international freight once. Fourth, <strong>international shipping</strong>: a menu of air, sea and express lines with different price, speed and restriction profiles, plus customs declaration handling on the China side.</p>
+<p>What an agent does <em>not</em> do matters just as much. They are not the seller, so they cannot guarantee authenticity beyond what QC photos show. They cannot make a domestic-only return policy work across an ocean. And they cannot repeal your country's import tax, prohibited-items rules or customs inspection. Every promise beyond the four services above should be read as advertising.</p>
+
+<h2>The real cost stack: agent fees explained</h2>
+<p>Taobao agent fees are usually quoted as a small service percentage, which makes the total sound trivial. The service fee is rarely the biggest line. Budget for the whole stack:</p>
+<ul>
+<li><strong>Item price</strong>, converted at the agent's exchange rate — check the rate against the mid-market rate, because a poor rate is a hidden fee on every order.</li>
+<li><strong>Domestic shipping</strong> from seller to warehouse: often free or a few yuan per parcel, but it adds up across many small orders.</li>
+<li><strong>Service fee</strong>: commonly a small percentage of the item price, sometimes waived during promotions or above a threshold, sometimes replaced by a flat per-order charge. Confirm on the agent's own fee page; structures change often.</li>
+<li><strong>Optional extras</strong>: detailed QC measurements, reinforced packaging, vacuum packing for soft goods, removal of retail shoe boxes. Some are worth it; vacuum packing and box removal can cut billed volume significantly.</li>
+<li><strong>International freight</strong>: normally the largest cost by far. It is charged on the greater of actual weight and volumetric (dimensional) weight, so light-but-bulky goods — puffer jackets, plush toys, shoes in retail boxes — bill far above their scale weight. A single small clothing parcel to Europe or North America commonly costs several times the item price in freight; consolidation is how the per-item cost falls.</li>
+<li><strong>Import tax and duties</strong> at your end, which depend on your country's thresholds and how the parcel is declared. Under-declaring value to dodge tax is a customs offence in most destinations and can get the parcel seized; do not ask an agent to do it.</li>
+</ul>
+<p>Worked logic rather than fake precision: a ¥150 top bought alone through an agent can easily land at two to three times its price once freight is added. The same top as one of eight items in a consolidated parcel adds only its share of one freight bill. Agents reward planned hauls and punish impulse singles — if you only want one standard item, check Taobao's official overseas shipping or an export platform first.</p>
+
+<h2>Choosing an agent: the checklist that matters</h2>
+<p>Well-known names in this space have included Superbuy, Wegobuy, CSSBuy and Pandabuy, and the churn is the point: agents have shut down before, sometimes with customer balances and warehouse parcels stranded. Treat any agent — famous or new — as a counterparty you are extending credit to, and check:</p>
+<ul>
+<li><strong>Years operating and a public fee table.</strong> If fees only appear at checkout, walk away.</li>
+<li><strong>QC photos included as standard</strong>, with the option to reject and return domestically while the item is still in China. That rejection window is the single most valuable thing an agent sells.</li>
+<li><strong>Storage window and what happens when it expires</strong> — fees, forced shipping or disposal should be written down, not discovered.</li>
+<li><strong>Freight lines to your country</strong> with published rates per weight band, volumetric divisor stated, and a clear prohibited-items list (batteries, liquids, food, medicines and replica-branded goods are common refusal categories).</li>
+<li><strong>Payment by a method with buyer protection</strong>, and a wallet policy you control: top up close to what you will spend, never park a large balance, and do not leave parcels sitting for months. A balance in an agent wallet is an unsecured loan to a small company.</li>
+<li><strong>Support that answers before you pay</strong>, in a language you read, with ticket history you can export.</li>
+</ul>
+<p>Brand-name searches like &ldquo;Superbuy alternative&rdquo; usually come from a fee change, a closed shipping line or a bad QC experience. Switching agents is normal; the checklist above is how you compare the replacement, rather than trusting whichever name a forum is promoting this month — agent referral schemes pay commissions, so discount recommendations that come with a sign-up link.</p>
+
+<h2>Platform by platform: where agents help most</h2>
+<h3>Taobao and Tmall</h3>
+<p>The core use case. Agents help most for clothes and shoes, where warehouse measurements catch sizing traps — buy against the seller's centimetre table and our <a href="/tools/china-size-conversion-charts/">size conversion charts</a>, never the S/M/L letter — and for small sellers who do not ship overseas. For standardised goods from Tmall flagship stores, official overseas shipping is often cheaper; see the route comparison in the <a href="/field-guides/how-to-buy-from-taobao/">Taobao guide</a>.</p>
+<h3>1688</h3>
+<p>Alibaba's domestic wholesale platform is where agent help is close to mandatory: sellers assume bulk orders, Chinese-language negotiation and mainland delivery, and many listings carry minimum quantities. An experienced 1688 agent can also ask the questions you cannot — real stock, lead time, whether the &ldquo;wholesale&rdquo; price applies to your quantity. The full picture is in <a href="/field-guides/how-to-buy-from-1688/">how to buy from 1688</a>.</p>
+<h3>Weidian</h3>
+<p>Weidian micro-stores are individual sellers with minimal storefronts and no buyer-protection depth comparable to Taobao. Agents will buy from them, but QC photos carry even more weight here, and counterfeit risk is higher. Price Weidian orders as final-sale gambles.</p>
+<h3>Xianyu</h3>
+<p>Xianyu is China's big second-hand marketplace. A Xianyu agent order is a used-goods purchase from an individual: condition descriptions vary, returns are hard even domestically, and electronics need functional checks a photo cannot provide. It can be excellent for discontinued items and risky for anything with a battery or a serial number.</p>
+
+<h2>The order flow, step by step</h2>
+<ol>
+<li>Find the listing and copy its link into the agent's order form, choosing colour/size exactly as the seller's options state.</li>
+<li>Pay item price plus domestic shipping (and service fee if charged upfront). The agent places the domestic order; sellers typically ship within a few days.</li>
+<li>Parcel arrives at the warehouse; QC photos appear in your account. Check them properly — measurements, colour, defects, wrong item. Reject now, while a domestic return is still cheap.</li>
+<li>Repeat until your haul is complete, watching the storage clock.</li>
+<li>Submit the parcel: choose a shipping line, confirm billed weight (actual vs volumetric), declare contents honestly, pay freight.</li>
+<li>Track, then handle import tax if your country charges it. Photograph the parcel before opening, in case of damage claims.</li>
+</ol>
+
+<h2>Risks to price in</h2>
+<p><strong>Counterfeits.</strong> Agents generally refuse obvious replicas at the warehouse, and customs in your country can seize them. If authenticity matters, buy from brand flagship stores and treat deep-discount listings as what they are. <strong>Final-sale reality.</strong> Once freight is paid, returns are rarely economic; the QC stage is your return window. <strong>Agent failure.</strong> Keep balances small, parcels moving, and records exported. <strong>Freight volatility.</strong> Air rates move with season and fuel; a quote from last month is not a promise. <strong>Restricted goods.</strong> Power banks, liquids, aerosols, food and medicines face carrier and customs limits that vary by line and destination — read the prohibited list before ordering, not after the warehouse rejects your parcel.</p>
+<p>Done with eyes open, a good agent turns China's domestic catalogue — deeper and often far cheaper than export platforms — into something an overseas buyer can actually use. Plan the haul, consolidate, respect volumetric weight, and keep your exposure small. For the shipping leg once goods are in hand, see <a href="/field-guides/shipping-shopping-home-from-china/">shipping your haul home from China</a>; for paying like a local on a trip, start with the <a href="/field-guides/payment-setup-walkthrough/">Alipay &amp; WeChat Pay setup walkthrough</a>.</p>
+""",
+ faq=[("What does a China shopping agent charge?",
+       "Typically a small service fee (often a percentage of item price, sometimes flat or waived), domestic shipping of a few yuan per parcel, optional QC/packaging extras, and international freight — usually the biggest cost, billed on the greater of actual and volumetric weight. Confirm the full fee table and exchange rate on the agent's own site before ordering."),
+      ("Is a Taobao agent worth it?",
+       "For clothes and shoes needing QC measurements, sellers who do not ship overseas, and multi-item consolidated hauls, usually yes. For a single standard item from a Tmall flagship store, Taobao's official overseas shipping is often cheaper. Agents reward planned hauls and punish one-off small orders."),
+      ("Can an agent buy from 1688, Weidian or Xianyu?",
+       "Yes — the same warehouse model covers all three. 1688 needs the most help (wholesale minimums, Chinese negotiation), Weidian carries higher counterfeit risk, and Xianyu is second-hand goods from individuals, so QC photos and final-sale pricing matter even more."),
+      ("How do I avoid losing money if an agent shuts down?",
+       "Keep wallet balances small and topped up just-in-time, do not leave parcels in storage for months, pay by methods with buyer protection, and export your order records. Agents in this industry have closed before with balances stranded; treat any balance as unsecured credit.")]),
+
+dict(slug="/field-guides/how-to-buy-from-1688/", schema="Article",
+ title="How to Buy from 1688 Outside China: Wholesale Rules, Agents & MOQs",
+ desc="How to buy from 1688 as an overseas buyer: what 1688 is, minimum order quantities, why most sellers need a shopping agent, 1688 in English, shipping from 1688, and Taobao vs 1688 compared honestly.",
+ h1="How to buy from 1688 outside China",
+ sub="1688 is Alibaba's domestic wholesale marketplace — factory prices, Chinese-only checkout, minimum quantities. It can be dramatically cheaper than Taobao, and it was never designed for you. Here is how overseas buyers actually use it.",
+ crumb=[("Home","/"),("Field guides","/field-guides/"),("How to buy from 1688","")],
+ body="""
+<p>Every sourcing rabbit hole eventually ends at 1688. The prices look impossible — a fraction of Taobao, a tenth of AliExpress — because 1688 is not a retail site. It is Alibaba Group's domestic wholesale platform, where Chinese factories and wholesalers sell to Chinese retailers, assume orders in quantity, negotiate in Chinese, and ship to mainland addresses. Searching &ldquo;how to buy from 1688&rdquo; from abroad means bridging all four of those assumptions. This guide covers what 1688 is, when its prices are real for a small overseas buyer, why a <a href="/field-guides/china-shopping-agent/">shopping agent</a> is usually involved, and how 1688 compares with <a href="/field-guides/how-to-buy-from-taobao/">Taobao</a> for the same goods.</p>
+
+<h2>What 1688 actually is</h2>
+<p>Think of Alibaba's platforms as layers. AliExpress is the export retail layer, priced for foreign consumers with international shipping built in. Taobao and Tmall are domestic retail: single items, consumer protection, prices that include retail margin. 1688 sits underneath both — the wholesale layer where Taobao sellers themselves often source. Listings show tiered pricing (the unit price drops as quantity rises), minimum order quantities (MOQs) that range from 2–5 pieces for small goods to hundreds for factory-direct lines, and product photos aimed at resellers, not end users. Sellers are factories, trading companies and wholesale-market stalls; many are the same businesses you would meet in <a href="/field-guides/yiwu-district-by-district/">Yiwu</a> or the <a href="/field-guides/guangzhou-wholesale-markets/">Guangzhou wholesale markets</a>, with the same rules: price is negotiable at volume, quality tiers vary within one listing, and the cheapest variant is rarely the one in the hero photo.</p>
+
+<h2>Can you buy from 1688 directly from abroad?</h2>
+<p>Directly, mostly no — and the exceptions are narrow. A 1688 account generally requires Chinese mobile verification, checkout runs through Alipay with domestic payment assumptions, sellers ship to mainland addresses, and customer service is in Chinese. There is no official 1688 English site; browser translation (searching &ldquo;1688 English&rdquo; usually means this) will render pages readable, but it does not solve account, payment or delivery. Some sellers will chat via translation tools and accept unusual arrangements, but for a typical overseas buyer the practical routes are two:</p>
+<ul>
+<li><strong>Through a shopping agent</strong> (the standard route): the agent orders with a Chinese account, receives at their warehouse, photographs for QC, consolidates and ships internationally. An experienced 1688 agent also negotiates and confirms stock in Chinese before money moves. See our <a href="/field-guides/china-shopping-agent/">China shopping agent guide</a> for fees and how to choose one.</li>
+<li><strong>While you are in China</strong>: order to a hotel or a friend's address, inspect on arrival, and carry or ship home — see <a href="/field-guides/shipping-shopping-home-from-china/">shipping your haul home</a>. This keeps domestic prices with no agent fee, but you still face account/payment setup; our <a href="/field-guides/payment-setup-walkthrough/">payment setup walkthrough</a> covers the Alipay side.</li>
+</ul>
+
+<h2>MOQs, tiered prices and the real unit cost</h2>
+<p>The headline 1688 price is the top-tier wholesale price. Reading a listing properly means checking: the MOQ (起订量）, the price ladder by quantity, whether mixed variants count toward the minimum, domestic shipping cost to the warehouse, and lead time — factory listings sometimes produce to order over days or weeks. A ¥3 item with an MOQ of 100 is not a ¥3 item for you; it is a ¥300 commitment plus freight on 100 units. Where 1688 genuinely wins for small buyers is categories with low MOQs and big retail markups: phone accessories, packaging, craft and hobby supplies, small homeware, party goods, basic apparel in quantity, and anything you were going to buy ten of anyway. Where it loses: single fashion items (Taobao's range, photos and returns are better), branded goods (counterfeit risk, no flagship-store safety), and anything bulky where international freight swamps the wholesale saving.</p>
+<p>Always compute landed cost, not unit price: item total + domestic shipping + agent service fee + international freight at volumetric weight + import tax, divided by units you will actually use. Dead stock is the most expensive inventory there is; a 30% saving on 50 units you needed 6 of is a loss wearing a bargain's clothes.</p>
+
+<h2>Taobao vs 1688: which one for what</h2>
+<ul>
+<li><strong>Single items, clothes, shoes:</strong> Taobao. Better photos, size tables, reviews with pictures, 7-day domestic returns, and sellers used to retail expectations.</li>
+<li><strong>Multiples, supplies, unbranded basics:</strong> 1688. The same goods often sit 30–70% below Taobao retail at modest quantities — reported ranges vary by category, so compare the exact listing, not the folklore.</li>
+<li><strong>Branded goods:</strong> Tmall flagship stores on Taobao, full stop. 1688 brand listings are wholesale, parallel or imitation more often than they are bargains.</li>
+<li><strong>Custom or private-label small runs:</strong> 1688 factories will discuss logos and packaging at quantities far below traditional export MOQs, but quality control becomes your job — samples first, always.</li>
+</ul>
+<p>Many experienced buyers use both in one haul: Taobao for the hero items, 1688 for the multiples, one agent warehouse consolidating everything into a single freight bill.</p>
+
+<h2>Quality control: samples, tiers and the bait listing</h2>
+<p>1688 listings frequently show a premium variant while the cheapest price tier is a thinner, smaller or simpler version. The agent's QC photos are your defence, but they only help if you know what to check: ask for weight, dimensions and material confirmation before ordering, and for anything beyond trivial value, order a sample quantity first. Check seller history the way Chinese buyers do — years on platform, transaction volume, repeat-buyer rate where shown, and whether the seller is a verified factory or a trading stall. A brand-new shop with factory prices and no history is a risk, not a discovery. For electronics, remember export rules and battery restrictions apply to freight regardless of how cheap the unit was; our <a href="/categories/electronics/">electronics guide</a> covers what is worth carrying versus shipping.</p>
+
+<h2>Shipping from 1688 to your country</h2>
+<p>There is no 1688 international shipping button for overseas retail buyers; the shipping leg is the agent's freight menu or your own arrangements from China. The economics are the same as any agent haul: freight billed on the greater of actual and volumetric weight, consolidation across sellers to spread the fixed cost, honest customs declaration, and import tax at your end. Wholesale quantities make volumetric weight bite harder — 50 boxed units bill by the box, not the product. Ask the agent about removing retail packaging or vacuum packing where safe, and confirm the billed-weight calculation before paying freight. If a trip is planned anyway, comparing agent freight against an extra checked bag (often 15–23 kg) is worthwhile; the maths is in <a href="/field-guides/shipping-shopping-home-from-china/">shipping your haul home from China</a>.</p>
+
+<h2>A sane first 1688 order</h2>
+<ol>
+<li>Pick one category with low MOQs where you genuinely need multiples — accessories, supplies, basics.</li>
+<li>Shortlist sellers with platform history; compare the full price ladder, not the headline tier.</li>
+<li>Have the agent confirm stock, variant, lead time and domestic shipping in Chinese before paying.</li>
+<li>Order the minimum sensible quantity as a sample; inspect QC photos against stated weight/dimensions/material.</li>
+<li>Consolidate with any Taobao items in the same warehouse, then ship once.</li>
+<li>Compute the true landed cost per usable unit before reordering bigger — that number, not the listing price, is your 1688 price.</li>
+</ol>
+<p>Used this way, 1688 is the deepest discount layer in Chinese e-commerce that a small overseas buyer can realistically reach. Used as a retail site with wholesale expectations, it is a machine for converting money into dead stock. The difference is respecting what the platform is: a wholesale market that happens to be online, with wholesale rules that apply to you too.</p>
+""",
+ faq=[("Can foreigners buy from 1688 directly?",
+       "Rarely. Accounts generally need Chinese mobile verification, checkout assumes Alipay and mainland delivery, and there is no official English site. Most overseas buyers order through a shopping agent with a Chinese account and warehouse, or order to an address while in China."),
+      ("What is the minimum order on 1688?",
+       "It varies by listing: small goods may start at 2–5 pieces, factory lines at hundreds. Prices are tiered by quantity, so the headline price usually requires the largest tier. Always check the MOQ, price ladder and whether mixed variants count before comparing with Taobao."),
+      ("Is 1688 cheaper than Taobao?",
+       "For multiples of unbranded goods, often 30–70% below Taobao retail at modest quantities, though it varies by category. For single items, clothes and branded goods, Taobao/Tmall is usually better once returns, sizing and authenticity are counted. Compare landed cost, not listing price."),
+      ("How does shipping from 1688 work?",
+       "1688 sellers ship domestically; international shipping is arranged by your shopping agent (consolidated freight billed on actual or volumetric weight) or by you from China. There is no built-in overseas checkout for typical retail buyers.")]),
 
 ]
