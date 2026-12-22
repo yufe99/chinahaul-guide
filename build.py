@@ -308,8 +308,10 @@ def page(p):
 <meta property="og:image" content="{og}"><meta property="og:site_name" content="ChinaHaul.guide">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(p['title'])}">
 <meta name="twitter:description" content="{esc(p['desc'])}"><meta name="twitter:image" content="{og}">
+<link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="manifest" href="/manifest.json">
 {ANALYTICS}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head><body>
@@ -495,7 +497,10 @@ def main():
         shutil.copytree(os.path.join(ROOT,"functions"),os.path.join(SITE,"functions"))
     for src,dst in [(os.path.join(ROOT,"wrangler.toml"),os.path.join(SITE,"wrangler.toml")),
                     (os.path.join(ROOT,"static_extra","account.js"),os.path.join(SITE,"assets","account.js")),
-                    (os.path.join(ROOT,"static_extra","manifest.json"),os.path.join(SITE,"manifest.json"))]:
+                    (os.path.join(ROOT,"static_extra","manifest.json"),os.path.join(SITE,"manifest.json")),
+                    (os.path.join(ROOT,"static_extra","favicon.ico"),os.path.join(SITE,"favicon.ico")),
+                    (os.path.join(ROOT,"static_extra","favicon.png"),os.path.join(SITE,"favicon.png")),
+                    (os.path.join(ROOT,"static_extra","apple-touch-icon.png"),os.path.join(SITE,"apple-touch-icon.png"))]:
         if os.path.isfile(src): shutil.copy(src,dst)
     urls = "".join(f"<url><loc>{BASE}{s}</loc><lastmod>{UPDATED}</lastmod></url>\n" for s in slugs)
     open(os.path.join(SITE,"sitemap.xml"),"w").write(
