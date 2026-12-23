@@ -33,6 +33,8 @@ dict(slug="/field-guides/", schema="CollectionPage",
 <div class="card"><h3><a href="/field-guides/how-to-buy-from-taobao/">How to buy from Taobao</a></h3><p>Three routes for overseas buyers, payment reality, Chinese sizing, and the traps that eat the saving.</p></div>
 <div class="card"><h3><a href="/field-guides/china-shopping-agent/">China shopping agents</a></h3><p>Taobao, 1688, Weidian and Xianyu agents: fees, warehouse QC, consolidation and how to choose one safely.</p></div>
 <div class="card"><h3><a href="/field-guides/how-to-buy-from-1688/">How to buy from 1688</a></h3><p>Wholesale prices, MOQs and agent routes — when 1688 beats Taobao and when it traps small buyers.</p></div>
+<div class="card"><h3><a href="/field-guides/shopping-agent-alternatives/">Shopping agent alternatives</a></h3><p>Superbuy, Wegobuy, CSSBuy or Pandabuy alternative? How to switch agents without losing balance, parcels or QC.</p></div>
+<div class="card"><h3><a href="/field-guides/how-to-use-xianyu/">How to use Xianyu</a></h3><p>China's second-hand marketplace from abroad: searching in Chinese, seller checks, inspection services and agent routes.</p></div>
 <div class="card"><h3><a href="/field-guides/metro-to-market-route-cards/">Metro-to-market route cards</a></h3><p>Station, line and exit for every major market in this guide, on one page.</p></div>
 </div>
 <h2>Two rules before any field guide</h2>
@@ -1112,5 +1114,83 @@ dict(slug="/field-guides/how-to-buy-from-1688/", schema="Article",
        "For multiples of unbranded goods, often 30–70% below Taobao retail at modest quantities, though it varies by category. For single items, clothes and branded goods, Taobao/Tmall is usually better once returns, sizing and authenticity are counted. Compare landed cost, not listing price."),
       ("How does shipping from 1688 work?",
        "1688 sellers ship domestically; international shipping is arranged by your shopping agent (consolidated freight billed on actual or volumetric weight) or by you from China. There is no built-in overseas checkout for typical retail buyers.")]),
+
+dict(slug="/field-guides/shopping-agent-alternatives/", schema="Article",
+ title="China Shopping Agent Alternatives: Switching from Superbuy, Wegobuy, CSSBuy or Pandabuy",
+ desc="Looking for a Superbuy, Wegobuy, CSSBuy or Pandabuy alternative? Compare China shopping agents on fees, QC, storage, freight lines and balance risk — and switch without stranding parcels or wallet money.",
+ h1="Shopping agent alternatives: how to switch safely",
+ sub="People search for a Superbuy alternative, Wegobuy alternative, CSSBuy alternative or Pandabuy alternative after a fee rise, a closed shipping line or a bad QC experience. The replacement matters less than how you compare — and how you leave.",
+ crumb=[("Home","/"),("Field guides","/field-guides/"),("Shopping agent alternatives","")],
+ body="""
+<p>Searches for a &ldquo;Superbuy alternative&rdquo;, &ldquo;Wegobuy alternative&rdquo;, &ldquo;CSSBuy alternative&rdquo; or &ldquo;Pandabuy alternative&rdquo; rarely mean the old agent stopped working entirely. They usually follow a specific trigger: service fees went up, the cheap shipping line to your country closed, QC photos got thinner, storage windows shrank, or support stopped answering. Each trigger points to a different replacement priority, which is why &ldquo;which agent is best?&rdquo; is the wrong first question. Start from what actually broke for you, then compare candidates on that axis — the full model is explained in our <a href="/field-guides/china-shopping-agent/">China shopping agent guide</a>.</p>
+
+<h2>Compare on the cost stack, not the headline fee</h2>
+<p>Agents advertise the service-fee percentage because it is the smallest, prettiest number. Your landed cost is item price at the agent's exchange rate, plus domestic shipping, service fee, optional QC and packaging extras, and international freight billed on the greater of actual and volumetric weight. A &ldquo;0% service fee&rdquo; agent with a poor exchange rate and expensive freight lines can cost more than a 5%-fee agent with honest rates. Before switching, price the same realistic basket both ways: three to five items you actually buy, consolidated, shipped to your postcode, including the exchange-rate margin against the mid-market rate that day. If a candidate will not publish freight rates per weight band and its volumetric divisor, that opacity is itself the answer.</p>
+
+<h2>The five checks that predict a good switch</h2>
+<ul>
+<li><strong>QC as standard.</strong> Basic warehouse photos included, measurements available, and — critically — the right to reject and return domestically while the item is still in China. That rejection window is the most valuable service an agent sells; an alternative without it is a downgrade whatever the fee.</li>
+<li><strong>Storage window in writing.</strong> How many free days, what happens on expiry (fees, forced shipping, disposal), and whether the clock is per item or per parcel. Consolidation only saves money if storage lets you wait for the full haul.</li>
+<li><strong>Freight lines to your country.</strong> Published rates, transit-time ranges, prohibited-items list, and whether tax-inclusive lines exist for your destination. A great agent with no viable line to your country is not an alternative for you.</li>
+<li><strong>Wallet and payment terms.</strong> Can you pay per order by a method with buyer protection, or must you top up a wallet? What are the withdrawal terms and fees for leftover balance? Agents in this industry have shut down before with customer balances stranded — keep balances small and just-in-time with any agent, new or famous.</li>
+<li><strong>Support before payment.</strong> Send a pre-sales question in your language and time the answer. Support quality rarely improves after your money arrives.</li>
+</ul>
+
+<h2>Switching without losing money or parcels</h2>
+<ol>
+<li><strong>Stop topping up the old wallet.</strong> Spend the balance down on orders you genuinely want, or withdraw it and accept the stated fee — a small withdrawal fee beats a stranded balance.</li>
+<li><strong>Ship or consolidate what is in the warehouse.</strong> Do not leave parcels sitting while you &ldquo;test&rdquo; the new agent; storage clocks keep running and a warehouse is not a safety-deposit box.</li>
+<li><strong>Export your records</strong>: order history, QC photos, freight invoices, support tickets. If a dispute or customs query surfaces later, you will want them outside the old account.</li>
+<li><strong>Test the new agent small.</strong> One modest order end to end — QC quality, billed weight honesty, packing, transit time — before moving a full haul.</li>
+<li><strong>Keep the old account open but empty</strong> until the test parcel lands and any refund windows close.</li>
+</ol>
+
+<h2>When the alternative is not another agent</h2>
+<p>Sometimes the right move is leaving the agent model for part of your buying. Taobao's official overseas shipping suits single standard items from larger sellers; see the route comparison in <a href="/field-guides/how-to-buy-from-taobao/">how to buy from Taobao</a>. For wholesale quantities, the question is less which agent and more whether the order belongs on <a href="/field-guides/how-to-buy-from-1688/">1688</a> at all. And if you are travelling to China, buying in person and using the <a href="/field-guides/shipping-shopping-home-from-china/">ship-it-home routes</a> removes agent fees entirely. Discount any recommendation that arrives with a referral sign-up link — agent referral schemes pay commissions, so forum &ldquo;best alternative&rdquo; threads are advertising as often as advice.</p>
+<p>Switch for a measured reason, compare the full cost stack on a real basket, empty the old wallet, and test small. Do that and the name on the warehouse matters far less than the terms underneath it.</p>
+""",
+ faq=[("What is the best alternative to Superbuy, Wegobuy, CSSBuy or Pandabuy?",
+       "There is no single best replacement; it depends on what broke for you — fees, freight lines to your country, QC quality or storage. Compare candidates on the full cost stack for a realistic basket, standard QC photos with domestic rejection, published freight rates, storage terms and wallet withdrawal rules, then test with one small order."),
+      ("How do I switch shopping agents without losing my balance?",
+       "Stop topping up, spend down or withdraw the old wallet balance, ship or consolidate anything in the old warehouse, export order and QC records, and keep the old account open but empty until a test parcel from the new agent has landed."),
+      ("Are 0% service fee agents cheaper?",
+       "Not necessarily. The service fee is usually the smallest line; exchange-rate margin and international freight (billed on actual or volumetric weight, whichever is greater) dominate. Price the same basket end to end with both agents before deciding.")]),
+
+dict(slug="/field-guides/how-to-use-xianyu/", schema="Article",
+ title="How to Use Xianyu from Abroad: Buying Second-Hand in China Safely",
+ desc="How to use Xianyu (闲鱼), China's second-hand marketplace, from outside China: searching in Chinese, checking sellers, inspection services, paying safely, and when a Xianyu agent is worth it.",
+ h1="How to use Xianyu from abroad",
+ sub="Xianyu is where China resells everything — discontinued sneakers, camera gear, collectibles, furniture. It is also a person-to-person market with no flagship-store safety net. Here is how overseas buyers use it without getting burned.",
+ crumb=[("Home","/"),("Field guides","/field-guides/"),("How to use Xianyu","")],
+ body="""
+<p>Xianyu （闲鱼， literally &ldquo;idle fish&rdquo;) is Alibaba's second-hand marketplace, and for overseas buyers it is the deepest source of discontinued, sold-out and genuinely used goods in China. It is also the riskiest platform in this guide: sellers are individuals, condition descriptions are self-reported, and the protections that make <a href="/field-guides/how-to-buy-from-taobao/">Taobao</a> forgiving mostly do not apply. This page covers how to use Xianyu from abroad — searching, vetting, paying and shipping — and when a Xianyu agent earns their fee.</p>
+
+<h2>What Xianyu is good for, and what to avoid</h2>
+<p>Good Xianyu categories share one trait: condition can be judged from photos and the item has no hidden failure mode. Discontinued clothing and sneakers, collectibles, books, mechanical items, and sold-out limited editions all qualify. Risky categories are anything with a battery, a serial number or an account lock: used phones and laptops (activation locks, swapped parts, battery health you cannot verify), anything that might be counterfeit where authenticity is the whole value, and high-value electronics generally. Price every Xianyu purchase as final-sale, because from abroad it effectively is.</p>
+
+<h2>Searching Xianyu in Chinese</h2>
+<p>There is no English Xianyu; search terms must be Chinese. Translate the product name, then add the condition words Chinese buyers use: 全新 (brand new), 仅拆封 (opened only), 九成新 (90% new), 有瑕疵 (has flaws — sellers who write this are often the honest ones), 包邮 (free domestic shipping), 可小刀 (slightly negotiable), 不议价 (price firm). Sort and filter by seller credit where the app offers it, and prefer listings with many original photos over stock images — a seller using catalogue photos for a used item is telling you something. Expect the app experience to assume a Chinese account and phone number; many overseas buyers therefore browse via agent search tools or ask an agent to source a specific listing link.</p>
+
+<h2>Vetting a seller before money moves</h2>
+<ul>
+<li><strong>Credit and history.</strong> Xianyu surfaces seller credit scores and transaction history; a long history of similar items beats a new account with one perfect listing.</li>
+<li><strong>Photo honesty.</strong> Ask for dated photos or a short video of the actual item, including flaws, labels, size tags and any serial plates. Refusal is an answer.</li>
+<li><strong>Chat before paying.</strong> Confirm condition, what's included, domestic shipping cost and dispatch time in the platform chat, so the record exists if a dispute opens. Keep communication on-platform.</li>
+<li><strong>Price sanity.</strong> Far below the going rate for the same item usually means counterfeit, damaged, or a bait listing that redirects you off-platform. Never move payment to a private transfer outside the platform's escrow — that is the classic Xianyu scam shape.</li>
+</ul>
+
+<h2>Paying, inspection and the agent route</h2>
+<p>On-platform Xianyu payment runs through Alipay escrow: money is held until the buyer confirms receipt, which protects domestic buyers who can inspect on arrival. From abroad you cannot inspect, and account, payment and delivery all assume mainland presence — which is why most overseas Xianyu orders go through a <a href="/field-guides/china-shopping-agent/">shopping agent</a>: the agent buys with a Chinese account, receives the parcel, photographs it at the warehouse, and consolidates it into your international shipment. Warehouse QC photos are your inspection moment; check them against the listing photos before authorising freight, while a domestic dispute is still possible. For higher-value items, Xianyu's inspection service （验货宝） routes goods through a third-party check before delivery — ask your agent whether it applies to the category and what it actually verifies, because it does not cover everything.</p>
+<p>Budget the agent route honestly: item price, domestic shipping, agent service fee, and international freight at volumetric weight. A bargain used jacket can stop being a bargain after freight; run the landed-cost maths the same way as any agent haul, and consolidate with other orders where storage windows allow.</p>
+
+<h2>Disputes and returns: the honest version</h2>
+<p>Domestic Xianyu disputes exist and escrow gives them teeth, but they are conducted in Chinese, on platform timelines, and usually end in a domestic return at someone's shipping expense. Through an agent, your leverage is strongest before the parcel leaves China and weakest after international freight is paid. That asymmetry should set your maximum bid: only pay prices where being wrong is annoying, not ruinous. For anything where authenticity or function is the value, buy new from a flagship store instead — see the route comparison in the <a href="/field-guides/how-to-buy-from-taobao/">Taobao guide</a> — and leave Xianyu to the categories where photos tell the truth.</p>
+""",
+ faq=[("Can foreigners buy on Xianyu directly?",
+       "Practically, rarely: accounts, Alipay escrow payment and delivery assume mainland presence, and there is no English interface. Most overseas buyers order through a shopping agent who buys domestically, photographs the item at their warehouse, and ships it internationally."),
+      ("Is Xianyu safe?",
+       "It is a person-to-person second-hand market: safe enough for categories where condition shows in photos, risky for electronics, batteries and anything where authenticity is the value. Keep payment inside platform escrow, vet seller credit and history, ask for dated photos, and price purchases as final-sale."),
+      ("What does a Xianyu agent do?",
+       "The agent buys the listing with a Chinese account, receives and photographs the parcel for QC, stores and consolidates it with other orders, and arranges international freight. The warehouse QC stage is your chance to reject a misdescribed item while a domestic dispute is still possible.")]),
 
 ]
