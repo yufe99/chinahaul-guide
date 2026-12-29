@@ -12,7 +12,8 @@ from content_field import FIELD
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, "site")
 BASE = "https://chinahaul.guide"
-UPDATED = "2026-12-23"
+UPDATED = "2026-12-29"
+PRICE_CHECKED = "2026-12-24"
 GA4_ID = "G-6B4NXXDETE"
 CLARITY_ID = "zuc4f93dqo"
 ANALYTICS = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script>
@@ -154,7 +155,33 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:7px 0;font-size:14
 .banner .chip{position:absolute;left:20px;bottom:20px;background:#ffc53d;color:#2a1454;font-weight:900;padding:9px 18px;border-radius:999px;transform:rotate(-2deg);box-shadow:0 12px 24px rgba(42,20,84,.35)}
 .reveal{animation:rise .7s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:26px}.hero h1{font-size:46px}.hero-img img.main{height:360px}.hero-img img.mini{left:6px;height:140px}.photo-strip{grid-template-columns:1fr}.photo-strip img{height:200px}h1{font-size:36px}body{font-size:16px}.banner img{height:210px}nav{margin-left:0}}
+img{max-width:100%}
+.btn-lg{font-size:18px;padding:16px 30px}
+.cta-micro{font-size:14.5px;color:#43365e;margin:10px 0 0}
+.trust-strip{display:flex;gap:10px 26px;flex-wrap:wrap;align-items:center;background:#faf5ff;border:2px solid #efe6f7;border-radius:18px;padding:14px 20px;margin:26px 0;font-size:15px}
+.trust-strip b{color:var(--red)}
+.share{border-top:2.5px solid var(--line);margin:36px 0 8px;padding-top:18px}
+.share h2{font-size:22px;margin:0 0 12px}.share h2::before{display:none}
+.share-btns{display:flex;gap:10px;flex-wrap:wrap}
+.share-btns a,.share-btns button{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border-radius:999px;border:2px solid var(--plum);background:#fff;color:var(--plum);font-weight:700;font-size:15px;cursor:pointer;font-family:inherit}
+.share-btns a:hover,.share-btns button:hover{background:var(--plum);color:#ffd166;text-decoration:none}
+.share-status{font-size:14.5px;color:var(--jade);font-weight:700;margin:10px 0 0;min-height:1.2em}
+.newsletter-form .nl-row{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.newsletter-form input[type=email]{flex:1 1 260px;width:auto}
+.newsletter-form .nl-consent{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;margin:14px 0 6px}
+.newsletter-form .nl-consent input{width:auto;margin-top:5px;transform:scale(1.25);accent-color:var(--jade)}
+.newsletter-form .nl-privacy{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+.newsletter-status{font-weight:700;color:var(--jade);margin:12px 0 0;min-height:1.2em}
+.nl-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.steps{counter-reset:step;list-style:none;padding:0}
+.steps li{counter-increment:step;position:relative;padding:14px 18px 14px 66px;background:#fff;border:2px solid #efe6f7;border-radius:16px;margin:12px 0;box-shadow:0 8px 20px rgba(42,20,84,.08)}
+.steps li::before{content:counter(step);position:absolute;left:16px;top:14px;width:36px;height:36px;display:grid;place-items:center;background:linear-gradient(140deg,var(--red),var(--vermilion));color:#fff;font-weight:900;border-radius:50%}
+.steps b{display:block;font-size:17.5px}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:22px}.hero h1{font-size:44px}.hero-img img.main{height:340px}.hero-img img.mini{left:6px;height:140px}.sticker.s2{right:6px}.photo-strip{grid-template-columns:1fr}.photo-strip img{height:200px}h1{font-size:36px}body{font-size:16px;overflow-x:clip}.banner img{height:190px}
+.hwrap{gap:10px;padding:10px 14px}nav{margin-left:0;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;padding-bottom:4px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{white-space:nowrap;padding:8px 14px}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{min-width:130px}
+.btn-lg{width:100%;text-align:center}.hero .btn.ghost{width:100%;text-align:center;margin-top:10px}
+.byline{border-radius:18px}.price{font-size:40px}.big{font-size:34px}main{padding:22px 16px 48px}}
 @media(prefers-reduced-motion:reduce){.card,.btn{transition:none}.card:hover,.btn:hover{transform:none}.marquee-track{animation:none}.reveal{animation:none}html{scroll-behavior:auto}}
 @media print{header,footer,.noprint,.marquee,.banner{display:none}body{background:#fff}}
 """
@@ -194,7 +221,16 @@ BANNERS = [
  ("/newsletter/", "haul-suitcase", "Open suitcase packed with a China shopping haul", "Newsletter"),
  ("/pricing/", "market-treasures", "Market treasures: toys, silk, tea and lanterns", "Pricing"),
 ]
+OG_ALT = {"og-haul-suitcase.jpg":"Open suitcase packed with a China shopping haul",
+ "og-huaqiangbei.jpg":"Huaqiangbei electronics market, Shenzhen",
+ "og-market-treasures.jpg":"Colourful Chinese market stall with blind-box toys, silk and tea",
+ "og-shanghai-neon.jpg":"Shanghai shopping street glowing with neon at dusk"}
+
 def banner_for(slug):
+    # Tool detail pages and pricing keep the tool / price cards in the
+    # first screen: title, one line, then the thing itself.
+    if slug.startswith("/tools/") and slug != "/tools/": return ""
+    if slug == "/pricing/": return ""
     for prefix, img, alt, chip in BANNERS:
         if slug.startswith(prefix):
             return (f"<div class='banner'><img src='/assets/{img}.webp' "
@@ -202,6 +238,45 @@ def banner_for(slug):
               f"sizes='(max-width:900px) 100vw, 880px' alt='{alt}' fetchpriority='high'>"
               f"<span class='chip'>{chip}</span></div>")
     return ""
+
+def newsletter_card():
+    # Real opt-in form: POSTs to /api/newsletter/subscribe, stored in
+    # KV with consent timestamp. The newsletter is planned, not
+    # sending yet, and the copy says so.
+    return ("<div class='card' style='border-top-color:var(--jade);background:linear-gradient(120deg,#d3f2e2,#fff 60%,#ffe9b8)'>"
+      "<h3>The Haul Letter — join the waitlist</h3>"
+      "<p>One email a month, planned: new instant-refund stores, dated price checks, city field notes and "
+      "policy changes that affect shoppers. <strong>Not sending yet</strong> — join the waitlist and the first "
+      "issue will go to your address. No spam, no list-selling, unsubscribe link in every email.</p>"
+      "<form class='newsletter-form' novalidate>"
+      "<div class='nl-row'><label class='nl-hp' aria-hidden='true'>Company<input name='company' tabindex='-1' autocomplete='off'></label>"
+      "<input type='email' name='email' required autocomplete='email' placeholder='you@example.com' aria-label='Email address'>"
+      "<button class='btn' type='submit'>Join the waitlist</button></div>"
+      "<label class='nl-consent'><input type='checkbox' name='consent'>"
+      "<span>Yes, email me The Haul Letter (monthly, planned) and waitlist updates from ChinaHaul.guide.</span></label>"
+      "<p class='nl-privacy'>We store your email, consent time and signup page only to send the newsletter. "
+      "See the <a href='/privacy/'>privacy policy</a>; unsubscribe any time via the link in an issue or "
+      "<a href='mailto:hello@chinahaul.guide'>hello@chinahaul.guide</a>.</p>"
+      "<p class='newsletter-status' aria-live='polite'></p></form></div>")
+
+def share_block(p, url):
+    # Share card copy: page headline + canonical URL, prefilled per network.
+    import urllib.parse
+    text = html.unescape(p["h1"]) + " — ChinaHaul.guide"
+    q = urllib.parse.quote
+    links = [("Share on X", f"https://twitter.com/intent/tweet?text={q(text)}&url={q(url)}"),
+      ("Facebook", f"https://www.facebook.com/sharer/sharer.php?u={q(url)}"),
+      ("WhatsApp", f"https://wa.me/?text={q(text + ' ' + url)}"),
+      ("Telegram", f"https://t.me/share/url?url={q(url)}&text={q(text)}"),
+      ("Email", f"mailto:?subject={q(text)}&body={q(text + chr(10) + url)}")]
+    btns = "".join(f"<a href='{u}' target='_blank' rel='noopener'>{t}</a>" for t, u in links)
+    return (f"<div class='share' data-share-url='{url}' data-share-text='{esc(text)}'>"
+      "<h2>Share this guide</h2><div class='share-btns'>" + btns +
+      "<button type='button' class='share-copy'>Copy link</button>"
+      "<button type='button' class='share-native' hidden>Share…</button></div>"
+      "<p class='share-status' aria-live='polite'></p></div>")
+
+SHARE_PREFIXES = ("/blog/", "/field-guides/", "/cities/", "/categories/", "/policy/", "/tools/")
 
 def page(p):
     url = BASE + p["slug"]
@@ -216,12 +291,8 @@ def page(p):
     if p.get("schema")=="WebApplication":
         schema.update({"applicationCategory":"TravelApplication",
           "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}})
-    newsletter = ("<div class='card' style='border-top-color:var(--jade);background:linear-gradient(120deg,#d3f2e2,#fff 60%,#ffe9b8)'>"
-      "<h3>The Haul Letter — planned</h3><p>One email a month: new instant-refund stores, price checks, "
-      "city field notes and policy changes that affect shoppers. <strong>Not launched yet</strong> — "
-      "email <a href='mailto:hello@chinahaul.guide?subject=Haul%20Letter%20waitlist'>hello@chinahaul.guide</a> "
-      "to join the waitlist, or see the <a href='/newsletter/'>newsletter page</a>. No spam, no list-selling, ever.</p></div>")
-    if p["slug"] in ("/blog/","/field-guides/"):
+    newsletter = newsletter_card()
+    if p["slug"] in ("/blog/","/field-guides/","/newsletter/"):
         p = dict(p); p["body"] = p["body"] + newsletter
     if p["slug"].startswith("/field-guides/"):
         p = dict(p); p["body"] = p["body"] + (
@@ -245,6 +316,34 @@ def page(p):
     if p.get("faq"):
         ld.append({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
           {"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p["faq"]]})
+    if p.get("howto"):
+        # Steps are rendered visibly below (steps_html) so the schema
+        # matches what a reader sees on the page.
+        ld.append({"@context":"https://schema.org","@type":"HowTo",
+          "name":html.unescape(p["h1"]),"description":html.unescape(p["desc"]),
+          "inLanguage":"en","step":[{"@type":"HowToStep","position":i+1,"name":n,"text":t}
+            for i,(n,t) in enumerate(p["howto"])]})
+    if p["slug"]=="/pricing/":
+        # Real offer only: $14.99 / 45 days, one payment. No ratings —
+        # there are no reviews to aggregate.
+        ld.append({"@context":"https://schema.org","@type":"Product",
+          "name":"ChinaHaul Haul Pass — 45 days",
+          "description":"Printable field-guide checklists, one-day itinerary print sheets, a tax-refund form checklist with tracker template, and a China-vs-home price-check worksheet. One payment, no auto-renewal, 14-day refund while unused.",
+          "image":BASE+"/assets/"+og_for(p["slug"]),"url":url,
+          "brand":{"@type":"Organization","name":"ChinaHaul.guide"},
+          "offers":{"@type":"Offer","price":"14.99","priceCurrency":"USD",
+            "availability":"https://schema.org/InStock","url":url,
+            "seller":{"@type":"Organization","name":"ChinaHaul.guide","url":BASE+"/"}}})
+    if p["slug"]=="/":
+        ld.append({"@context":"https://schema.org","@type":"Organization",
+          "name":"ChinaHaul.guide","url":BASE+"/",
+          "logo":BASE+"/assets/logo.svg","email":"hello@chinahaul.guide",
+          "description":"Independent English-language guide to shopping in China: dated prices, policy explainers and free planning tools. Not affiliated with the Chinese government or any brand or retailer named on the site."})
+    steps_html = ""
+    if p.get("howto"):
+        steps_html = ("<h2>Step by step</h2><ol class='steps'>" + "".join(
+          f"<li><b>{esc(n)}</b>{esc(t)}</li>" for n,t in p["howto"]) + "</ol>")
+    share_html = share_block(p, url) if p["slug"].startswith(SHARE_PREFIXES) else ""
     faq_html = ""
     if p.get("faq"):
         faq_html = "<h2>Frequently asked questions</h2>" + "".join(
@@ -257,25 +356,24 @@ def page(p):
     og = BASE+"/assets/"+og_for(p["slug"])
     byline = (f"<div class='byline'><span>By <b>ChinaHaul Guide editors</b></span>"
       f"<span>Published 17 Dec 2026</span><span>Last updated {UPDATED}</span>"
-      f"<span>Prices &amp; policies checked {UPDATED}</span></div>")
+      f"<span>Prices &amp; policies checked {PRICE_CHECKED}</span></div>")
     tldr = f"<div class='tldr'><b>The short answer</b>{p['sub']}</div>"
     disclosure = ("<div class='disclosure'><strong>Disclosure:</strong> ChinaHaul.guide is an independent "
       "guide, not affiliated with the Chinese government or any brand or retailer named here. "
       "No affiliate links are live yet; when they are added they will be labelled and will not change our rankings "
       "(see <a href='/affiliate-disclosure/'>affiliate disclosure</a> and <a href='/editorial-policy/'>editorial policy</a>). "
       "Prices and policies change — verify before you travel or buy.</div>")
-    newsletter = ("<div class='card' style='border-top-color:var(--jade);background:linear-gradient(120deg,#d3f2e2,#fff 60%,#ffe9b8)'>"
-      "<h3>The Haul Letter — planned</h3><p>One email a month: new instant-refund stores, price checks, "
-      "city field notes and policy changes that affect shoppers. <strong>Not launched yet</strong> — "
-      "email <a href='mailto:hello@chinahaul.guide?subject=Haul%20Letter%20waitlist'>hello@chinahaul.guide</a> "
-      "to join the waitlist, or see the <a href='/newsletter/'>newsletter page</a>. No spam, no list-selling, ever.</p></div>")
+    newsletter = newsletter_card()
     if p["slug"] in ("/blog/","/field-guides/"):
         p = dict(p); p["body"] = p["body"] + newsletter
     if p["slug"]=="/":
         head = ("<div class='hero reveal'><div><p class='kicker'>The independent China shopping guide</p>"
           f"<h1>{esc(p['h1']).replace('China haul', chr(60)+'span class='+chr(34)+'hl'+chr(34)+chr(62)+'China haul'+chr(60)+'/span'+chr(62))}</h1><p class='sub'>{p['sub']}</p>"
-          "<p><a class='btn' href='/tools/china-tax-refund-calculator/'>Calculate your tax refund</a> "
+          "<p><a class='btn btn-lg' href='/tools/china-tax-refund-calculator/'>Calculate your tax refund →</a> "
           "<a class='btn ghost' href='/cities/'>Browse city guides</a></p>"
+          "<p class='cta-micro'><strong>Free · no sign-up · runs in your browser.</strong> "
+          "Trip coming up? The printable pack is the <a href='/pricing/'>Haul Pass — $14.99 for 45 days</a>, "
+          "one payment, no auto-renewal.</p>"
           "<p><span class='seal' aria-hidden='true'>\u8d2d</span><strong>Free tools, dated prices, official sources.</strong> "
           "No affiliate links live yet — rankings stay honest.</p></div>"
           "<div class='hero-img'><span class='sticker s1'>~9% tax back</span>"
@@ -295,19 +393,28 @@ def page(p):
           "<figure><img src='/assets/shanghai-neon-900.webp' alt='Shanghai shopping street glowing with neon at dusk' loading='lazy' decoding='async'><figcaption>Shanghai after dark</figcaption></figure>"
           "<figure><img src='/assets/huaqiangbei-900.webp' alt='Huaqiangbei electronics market, Shenzhen' loading='lazy' decoding='async'><figcaption>Huaqiangbei, Shenzhen</figcaption></figure>"
           "<figure><img src='/assets/market-treasures-900.webp' alt='Market stall with blind-box toys, silk, tea and lanterns' loading='lazy' decoding='async'><figcaption>Market treasures</figcaption></figure></div>")
-        main_html = head + byline + stats + strip + p["body"] + newsletter + faq_html + disclosure
+        trust = ("<div class='trust-strip'><span><b>Independent guide</b> — not affiliated with the Chinese "
+          "government or any brand named here</span>"
+          "<span><b>Dated figures</b> — official statistic, price check or labelled estimate, "
+          "per our <a href='/editorial-policy/'>editorial policy</a></span>"
+          "<span><b>No affiliate links live yet</b> — see <a href='/affiliate-disclosure/'>disclosure</a></span>"
+          "<span><b>Corrections welcome</b> — <a href='mailto:hello@chinahaul.guide'>hello@chinahaul.guide</a></span></div>")
+        main_html = head + trust + byline + stats + strip + p["body"] + newsletter + faq_html + disclosure
     else:
         main_html = (crumb + banner_for(p["slug"]) + f"<h1>{esc(p['h1'])}</h1>" + byline + tldr + p["body"]
-                     + faq_html + disclosure)
+                     + steps_html + faq_html + share_html + disclosure)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p['title'])}</title><meta name="description" content="{esc(p['desc'])}">
 <link rel="canonical" href="{url}"><meta name="robots" content="index, follow">
 <meta property="og:title" content="{esc(p['title'])}"><meta property="og:description" content="{esc(p['desc'])}">
 <meta property="og:type" content="website"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{og}"><meta property="og:site_name" content="ChinaHaul.guide">
+<meta property="og:image" content="{og}"><meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630"><meta property="og:image:alt" content="{esc(OG_ALT.get(og_for(p['slug']),'ChinaHaul.guide'))}">
+<meta property="og:site_name" content="ChinaHaul.guide"><meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(p['title'])}">
 <meta name="twitter:description" content="{esc(p['desc'])}"><meta name="twitter:image" content="{og}">
+<meta name="twitter:image:alt" content="{esc(OG_ALT.get(og_for(p['slug']),'ChinaHaul.guide'))}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
@@ -318,7 +425,7 @@ def page(p):
 <header><div class="hwrap"><a class="logo" href="/">China<span>Haul</span>.guide</a><nav>{nav}<span id="account-slot"></span></nav></div></header>
 <main{wide}>{main_html}
 <p class="updated">Last updated {UPDATED}. Prices and policies change — check the official source before you rely on a figure.</p>
-</main>{footer_html()}<script src="/assets/account.js" defer></script></body></html>"""
+</main>{footer_html()}<script src="/assets/account.js" defer></script><script src="/assets/newsletter.js" defer></script><script src="/assets/share.js" defer></script></body></html>"""
 
 TRUST = [
 dict(slug="/editorial-policy/", schema="WebPage",
@@ -497,6 +604,8 @@ def main():
         shutil.copytree(os.path.join(ROOT,"functions"),os.path.join(SITE,"functions"))
     for src,dst in [(os.path.join(ROOT,"wrangler.toml"),os.path.join(SITE,"wrangler.toml")),
                     (os.path.join(ROOT,"static_extra","account.js"),os.path.join(SITE,"assets","account.js")),
+                    (os.path.join(ROOT,"static_extra","newsletter.js"),os.path.join(SITE,"assets","newsletter.js")),
+                    (os.path.join(ROOT,"static_extra","share.js"),os.path.join(SITE,"assets","share.js")),
                     (os.path.join(ROOT,"static_extra","manifest.json"),os.path.join(SITE,"manifest.json")),
                     (os.path.join(ROOT,"static_extra","favicon.ico"),os.path.join(SITE,"favicon.ico")),
                     (os.path.join(ROOT,"static_extra","favicon.png"),os.path.join(SITE,"favicon.png")),
