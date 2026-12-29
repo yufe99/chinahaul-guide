@@ -24,7 +24,9 @@ dict(slug="/policy/", schema="CollectionPage",
 <div class="card"><h3><a href="/policy/vat-refund-vs-china-tax-refund/">VAT refund vs China tax refund</a></h3><p>Why China's scheme pays about 9%, not 20%.</p></div>
 </div>
 <p>Not sure which entry policy covers you? Use the <a href="/tools/china-visa-free-checker/">visa-free checker</a>, then confirm on an official consular page.</p>
-"""),
+""",
+ faq=[("What changed to make the China haul practical?","30-day visa-free entry for 49 countries (extended to 31 December 2028), 240-hour visa-free transit for 57 countries, a departure tax refund from a ¥200 basket, and foreign-card payments in Alipay and WeChat Pay."),
+      ("Are these guides official advice?","No. They are dated, sourced explainers for shoppers. Admission, refunds and customs decisions belong to the competent authorities — confirm on an official source before you travel or buy.")]),
 
 P("/policy/china-visa-free-entry-explained/",
  "China Visa-Free Entry Explained: 49 Countries, 30 Days, to 2028",
