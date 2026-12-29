@@ -35,6 +35,7 @@ dict(slug="/field-guides/", schema="CollectionPage",
 <div class="card"><h3><a href="/field-guides/how-to-buy-from-1688/">How to buy from 1688</a></h3><p>Wholesale prices, MOQs and agent routes — when 1688 beats Taobao and when it traps small buyers.</p></div>
 <div class="card"><h3><a href="/field-guides/shopping-agent-alternatives/">Shopping agent alternatives</a></h3><p>Superbuy, Wegobuy, CSSBuy or Pandabuy alternative? How to switch agents without losing balance, parcels or QC.</p></div>
 <div class="card"><h3><a href="/field-guides/how-to-use-xianyu/">How to use Xianyu</a></h3><p>China's second-hand marketplace from abroad: searching in Chinese, seller checks, inspection services and agent routes.</p></div>
+<div class="card"><h3><a href="/field-guides/how-to-buy-from-weidian/">How to buy from Weidian</a></h3><p>China's micro-store platform from abroad: why overseas checkout fails, how Weidian agents work, fees, QC and the replica trap.</p></div>
 <div class="card"><h3><a href="/field-guides/metro-to-market-route-cards/">Metro-to-market route cards</a></h3><p>Station, line and exit for every major market in this guide, on one page.</p></div>
 </div>
 <h2>Two rules before any field guide</h2>
@@ -285,10 +286,10 @@ dict(slug="/for-brands/", schema="WebPage",
       ("Can Chinese brands contact you in Chinese?","Yes — email hello@chinahaul.guide in Chinese or English.")]),
 
 dict(slug="/newsletter/", schema="WebPage",
- title="The Haul Letter — ChinaHaul.guide Newsletter (Planned)",
- desc="A planned monthly email for China shoppers: instant-refund store updates, dated price checks, city field notes and policy changes. Join the waitlist.",
+ title="The Haul Letter — ChinaHaul.guide Newsletter Waitlist",
+ desc="Join the waitlist for a planned monthly email for China shoppers: instant-refund store updates, dated price checks, city field notes and policy changes.",
  h1="The Haul Letter",
- sub="One email a month for people planning a China shopping trip. Planned, not launched — join the waitlist and we will tell you when it starts.",
+ sub="One email a month for people planning a China shopping trip. Planned, not sending yet — join the waitlist below and the first issue will go to your address.",
  crumb=[("Home","/"),("Newsletter","")],
  body="""
 <h2>What will be in it</h2>
@@ -300,10 +301,11 @@ dict(slug="/newsletter/", schema="WebPage",
 <li><strong>One route per issue</strong> — a one-day shopping itinerary you can steal.</li>
 </ul>
 <h2>How to join the waitlist</h2>
-<p>The newsletter is <strong>planned, not live</strong>: there is no signup backend yet, and we would rather say so than collect addresses into a void. Email <a href="mailto:hello@chinahaul.guide?subject=Haul%20Letter%20waitlist">hello@chinahaul.guide</a> with the subject “Haul Letter waitlist” and, if you like, the city you are shopping in. When the first issue is ready we will email the waitlist once to confirm — no spam, no list-selling, unsubscribe in every issue. Until then, the <a href="/blog/">blog</a> and <a href="/field-guides/">field guides</a> carry the same updates in public.</p>
+<p>The newsletter is <strong>planned, not sending yet</strong> — and the waitlist is real: use the form below, tick the consent box, and your address is stored with the time you consented, only to send The Haul Letter. No spam, no list-selling, and every issue will carry an unsubscribe link; you can also email <a href="mailto:hello@chinahaul.guide">hello@chinahaul.guide</a> to unsubscribe or have your address deleted at any time (see the <a href="/privacy/">privacy policy</a>). Until the first issue, the <a href="/blog/">blog</a> and <a href="/field-guides/">field guides</a> carry the same updates in public.</p>
 """,
- faq=[("Is the newsletter live?","Not yet. It is planned; the waitlist is by email so we do not collect addresses without a real publication behind it."),
-      ("How often will it send?","Monthly, plus a rare extra issue when a policy change materially affects shoppers.")]),
+ faq=[("Is the newsletter live?","Not sending yet — it is planned monthly. The waitlist form on this page is live: your address is stored with your explicit consent so the first issue can reach you."),
+      ("How often will it send?","Monthly, plus a rare extra issue when a policy change materially affects shoppers."),
+      ("What do you store when I join?","Your email address, the time you consented, and the page you signed up on — used only to send the newsletter, never sold or shared. Unsubscribe via the link in any issue or hello@chinahaul.guide.")]),
 
 dict(slug="/field-guides/shipping-shopping-home-from-china/", schema="Article",
  title="Shipping Your China Haul Home: SF, EMS, China Post & the Suitcase Maths",
@@ -566,6 +568,11 @@ dict(slug="/field-guides/payment-setup-walkthrough/", schema="Article",
 <h2>Transport and daily life codes</h2>
 <p>Inside Alipay, the transport section generates metro and bus QR codes city by city — activate each city on arrival. Didi ride-hailing can be used through Alipay/WeChat mini-programs with foreign-card payment in many cities. Keep your hotel address in Chinese characters on your phone for drivers and courier forms; the <a href="/tools/bargaining-phrase-cards/">phrase cards</a> cover the shopping conversations.</p>
 """,
+ howto=[("Install Alipay and WeChat before you fly","Register with your home mobile number while SMS verification and bank approvals still reach you easily."),
+      ("Verify identity with your passport","Name exactly as printed, photo page upload."),
+      ("Link a foreign card, plus a backup","Link a foreign Visa/Mastercard and add a second card; warn your bank or expect an approval prompt on first China transactions."),
+      ("Test and screenshot","Make a tiny test transaction if offered, and screenshot your payment QR and transport-code screens for offline reference."),
+      ("Sort data for landing","An eSIM or roaming plan that works on arrival — payment apps without data are paperweights.")],
  faq=[("Do I need both Alipay and WeChat Pay?","One is enough for most shopping; both is resilience. Some small merchants prefer one, and a blocked card on one platform should not end your day."),
       ("Why was I charged a fee on a big QR payment?","Foreign-card QR payments over ¥200 carry a reported 3% platform fee on the whole amount, plus possible bank FX fees.")]),
 
@@ -978,6 +985,11 @@ dict(slug="/field-guides/how-to-buy-from-taobao/", schema="Article",
 </ul>
 <p>Done with eyes open, buying from Chinese websites like Taobao is still one of the best-value ways to shop — the catalogue depth is unmatched and, for clothes especially, prices can be a fraction of export-platform equivalents. The saving survives when you pick the right route, buy sizes in centimetres, and respect freight maths. For the shipping leg in detail, continue to <a href="/field-guides/shipping-shopping-home-from-china/">shipping your haul home from China</a>; for paying like a local once you land, start with the <a href="/field-guides/payment-setup-walkthrough/">payment setup walkthrough</a>.</p>
 """,
+ howto=[("Try Taobao official overseas shipping first","Set your delivery country in the app; eligible listings ship direct or via a Cainiao consolidation warehouse. Cheapest route when it works, but eligibility is per listing and destination."),
+      ("Use a shopping agent for the gaps","Paste the Taobao link into the agent's site, pay the agent, and they buy domestically, photograph items for quality control at their warehouse, consolidate, and ship to you."),
+      ("Price the whole chain before ordering","Service fee, domestic shipping, extras, and international freight — charged on the greater of actual and volumetric weight. Confirm on the agent's fee page."),
+      ("Check QC photos before freight is spent","Reject wrong sizes, stains and bait-and-switch listings while a domestic return is still cheap; cross-border returns usually cost more than the item."),
+      ("Or order while you are in China","Set up payment before landing, order to your hotel or a pickup locker early in the trip, and use the domestic 7-day no-reason return window while you are there.")],
  faq=[("Can I buy from Taobao outside China without an agent?",
        "Often, yes. Taobao's official overseas shipping (with Cainiao) covers many countries for eligible listings, either direct or via a consolidation warehouse. If a seller only ships domestically, or you want warehouse quality-check photos before paying international freight, an agent is the fallback."),
       ("How do I pay on Taobao with a foreign card?",
@@ -994,7 +1006,7 @@ dict(slug="/field-guides/china-shopping-agent/", schema="Article",
  sub="A Taobao agent, 1688 agent or general China shopping agent is a warehouse with a Chinese checkout attached. Used well, it unlocks sellers who never ship abroad. Used carelessly, freight and fees quietly cost more than the goods.",
  crumb=[("Home","/"),("Field guides","/field-guides/"),("China shopping agent","")],
  body="""
-<p>Most overseas buyers meet the agent model through Taobao: you paste a product link into the agent's website, pay the agent in your own currency, and the agent buys the item with a Chinese account, receives it at a warehouse in China, photographs it, stores it while your other orders arrive, then packs everything into one international parcel. The same model covers Tmall, <a href="/field-guides/how-to-buy-from-1688/">1688</a>, Weidian micro-stores and even second-hand listings on Xianyu — which is why searches for a Taobao agent, 1688 agent, Weidian agent and Xianyu agent all lead to the same handful of companies. This guide explains what you are actually paying for, where the money leaks, and how to pick an agent the way you would pick a freight forwarder. If you have not yet decided whether you need one at all, start with our <a href="/field-guides/how-to-buy-from-taobao/">guide to buying from Taobao outside China</a>, which compares agents against Taobao's official overseas shipping and ordering while you are in China.</p>
+<p>Most overseas buyers meet the agent model through Taobao: you paste a product link into the agent's website, pay the agent in your own currency, and the agent buys the item with a Chinese account, receives it at a warehouse in China, photographs it, stores it while your other orders arrive, then packs everything into one international parcel. The same model covers Tmall, <a href="/field-guides/how-to-buy-from-1688/">1688</a>, <a href="/field-guides/how-to-buy-from-weidian/">Weidian micro-stores</a> and even second-hand listings on Xianyu — which is why searches for a Taobao agent, 1688 agent, Weidian agent and Xianyu agent all lead to the same handful of companies. This guide explains what you are actually paying for, where the money leaks, and how to pick an agent the way you would pick a freight forwarder. If you have not yet decided whether you need one at all, start with our <a href="/field-guides/how-to-buy-from-taobao/">guide to buying from Taobao outside China</a>, which compares agents against Taobao's official overseas shipping and ordering while you are in China.</p>
 
 <h2>What a shopping agent actually does</h2>
 <p>Strip away the marketing and an agent sells four services. First, <strong>domestic checkout</strong>: a Chinese account, Alipay and a mainland delivery address, so sellers who only ship inside China will accept the order. Second, <strong>receiving and quality control</strong>: warehouse staff open the parcel, check colour, size and obvious defects, and upload photos — some agents include basic photos free, others charge for detailed measurements or extra angles. Third, <strong>storage and consolidation</strong>: items from different sellers accumulate in your warehouse slot, typically with a free storage window measured in weeks to a few months, then get packed together so you pay international freight once. Fourth, <strong>international shipping</strong>: a menu of air, sea and express lines with different price, speed and restriction profiles, plus customs declaration handling on the China side.</p>
@@ -1192,5 +1204,61 @@ dict(slug="/field-guides/how-to-use-xianyu/", schema="Article",
        "It is a person-to-person second-hand market: safe enough for categories where condition shows in photos, risky for electronics, batteries and anything where authenticity is the value. Keep payment inside platform escrow, vet seller credit and history, ask for dated photos, and price purchases as final-sale."),
       ("What does a Xianyu agent do?",
        "The agent buys the listing with a Chinese account, receives and photographs the parcel for QC, stores and consolidates it with other orders, and arranges international freight. The warehouse QC stage is your chance to reject a misdescribed item while a domestic dispute is still possible.")]),
+
+dict(slug="/field-guides/how-to-buy-from-weidian/", schema="Article",
+ title="How to Buy from Weidian Outside China: Micro-Stores, Agents & Fees",
+ desc="How to buy from Weidian (微店) as an overseas buyer: what Weidian is, why direct checkout fails abroad, how a Weidian agent works step by step, the real fee stack, QC, and the replica and customs risks to avoid.",
+ h1="How to buy from Weidian outside China",
+ sub="Weidian is where China's smallest sellers live — indie labels, handmade makers, fan-merch shops and one-person stores that never appear on Taobao. It is also Chinese-only, mainland-delivery-only, and unusable from abroad without help. Here is the honest route in.",
+ crumb=[("Home","/"),("Field guides","/field-guides/"),("How to buy from Weidian","")],
+ body="""
+<p>Search &ldquo;how to buy from Weidian&rdquo; and you will find agent sign-up links before you find an explanation. Start with what the platform is. Weidian （微店， literally &ldquo;micro-store&rdquo;) is a lightweight shopfront tool that lets anyone in China open a tiny online store in minutes, usually shared as a link through WeChat or social posts rather than discovered through a big marketplace search. There is no Weidian equivalent of browsing Taobao's catalogue: you arrive with a specific shop link someone gave you, or you do not arrive at all. That structure explains both its appeal — independent clothing labels, handmade goods, small-batch fan merchandise, niche hobby sellers — and its risks, because a micro-store carries none of the flagship-store guarantees of <a href="/field-guides/how-to-buy-from-taobao/">Taobao and Tmall</a>.</p>
+
+<h2>Why you cannot just check out from abroad</h2>
+<p>Weidian was built for domestic, mobile, Chinese-language selling. In practice an overseas buyer hits four walls: the interface and seller chat are in Chinese; account and payment flows assume mainland identity and domestic payment methods such as Alipay or WeChat Pay with mainland banking behind them; sellers ship to mainland addresses only; and after-sales (returns, refunds, disputes) happens inside that same domestic system, on domestic timelines. There is no official Weidian English storefront and no international shipping option at checkout. Browser translation makes a listing readable; it solves none of the four walls. That is why nearly every overseas Weidian order goes through a <a href="/field-guides/china-shopping-agent/">China shopping agent</a> — the same companies that handle Taobao, <a href="/field-guides/how-to-buy-from-1688/">1688</a> and <a href="/field-guides/how-to-use-xianyu/">Xianyu</a> orders, because the underlying problem is identical.</p>
+
+<h2>How buying from Weidian through an agent works</h2>
+<ol>
+<li><strong>Find the exact shop and item link.</strong> Weidian discovery happens off-platform — a seller's WeChat post, a fan community, a social-media recommendation. Save the full product link, the variant (colour, size), and screenshots of the listing, because micro-store listings change or vanish without notice.</li>
+<li><strong>Paste the link into the agent's order form.</strong> Most agents accept a Weidian link the same way they accept a Taobao link, but some require a manual or &ldquo;fill-in&rdquo; order because Weidian pages do not always parse automatically. Specify variant, quantity and any note for the seller in the order remarks.</li>
+<li><strong>Pay the agent, not the seller.</strong> You pay the item price plus domestic shipping to the agent's warehouse, converted at the agent's exchange rate, plus any service fee. The agent then buys with a Chinese account and domestic payment.</li>
+<li><strong>Wait for domestic delivery and QC photos.</strong> The parcel goes to the agent's warehouse in China, where staff photograph it. This is your one real inspection moment: check colour, size tag, stitching, print quality and quantity against the listing screenshots before you authorise international freight.</li>
+<li><strong>Consolidate and ship internationally.</strong> Combine the Weidian item with other orders in the same warehouse where storage windows allow, choose a freight line, declare the contents honestly, and pay freight billed on the greater of actual and volumetric weight.</li>
+<li><strong>Receive and check promptly.</strong> Photograph the parcel as you open it. If something is wrong, your leverage is now mostly gone — which is why step 4 matters more on Weidian than on any other platform in this guide.</li>
+</ol>
+
+<h2>What it really costs: the fee stack</h2>
+<p>The listing price is the smallest part of the decision. A realistic Weidian landed cost is: item price at the agent's exchange rate (check the margin against the mid-market rate that day), domestic shipping from seller to warehouse, the agent's service fee (a percentage, a flat per-item fee, or folded into the exchange rate and freight), optional extras such as detailed QC photos or reinforced packaging, international freight at volumetric weight, and import tax or VAT in your country. For a single low-priced item, freight routinely exceeds the item price; Weidian only makes financial sense consolidated with other purchases, or when the item genuinely cannot be bought anywhere else. Price the whole stack before ordering, the same discipline as any agent haul — our <a href="/field-guides/china-shopping-agent/">shopping agent guide</a> shows how to compare agents on total cost rather than headline fees, and <a href="/field-guides/shopping-agent-alternatives/">shopping agent alternatives</a> covers switching safely if your current agent handles Weidian links poorly.</p>
+
+<h2>Choosing a Weidian seller you can trust</h2>
+<ul>
+<li><strong>History over polish.</strong> A shop that has sold the same category for a long time, with buyer photos and repeat customers in its community, beats a brand-new shop with perfect product renders.</li>
+<li><strong>Real photos, real details.</strong> Listings with the seller's own photos, size tables in centimetres, fabric or material composition and clear dispatch times are a good sign. Stock photos and vague descriptions are not.</li>
+<li><strong>Pre-order honesty.</strong> Much Weidian selling is small-batch or made-to-order, with production waits of weeks. A seller who states the wait plainly is safer than one promising instant dispatch on everything.</li>
+<li><strong>Chat responsiveness.</strong> Ask your agent to confirm stock, variant and dispatch time with the seller before paying. A seller who does not answer before the sale will not answer after it.</li>
+<li><strong>Price sanity.</strong> If a branded item is priced at a small fraction of its retail price, you are not looking at a bargain. See the next section.</li>
+</ul>
+
+<h2>The replica trap, and why we will not help you into it</h2>
+<div class="note"><strong>Read this before ordering anything branded from Weidian.</strong> Alongside legitimate indie sellers, Weidian hosts a large trade in counterfeit and replica goods. Buying them is not a grey area we can help you navigate: counterfeits can be seized and destroyed by customs, can trigger account penalties with agents and payment providers, and importing them for resale is illegal in most destinations. Agents increasingly refuse or return replica orders at the warehouse. If a listing's appeal is a famous logo at an impossible price, close the tab. Buy the independent label, the handmade piece, the fan merch — the things Weidian is actually good for — and buy branded goods from flagship stores instead.</div>
+<p>The same caution applies to sizing and quality even with honest sellers. Chinese sizing runs smaller than US/EU sizing, micro-store size tables are sometimes approximate, and returns from abroad are effectively impossible once freight is paid. Measure a garment you own, compare in centimetres, and size up when between sizes. Our <a href="/tools/china-size-conversion-charts/">size conversion charts</a> help translate the tag.</p>
+
+<h2>Weidian vs Taobao vs Xianyu: which platform for what</h2>
+<ul>
+<li><strong>Weidian:</strong> independent labels, handmade and small-batch goods, fan merchandise, sellers you found through a community link. Highest discovery value, weakest buyer protection.</li>
+<li><strong>Taobao/Tmall:</strong> mainstream retail with reviews, size tables, 7-day domestic returns and flagship stores for brands. Start here for anything standard — see <a href="/field-guides/how-to-buy-from-taobao/">how to buy from Taobao</a>.</li>
+<li><strong>1688:</strong> wholesale quantities of unbranded goods at factory prices, with minimum orders. See <a href="/field-guides/how-to-buy-from-1688/">how to buy from 1688</a>.</li>
+<li><strong>Xianyu:</strong> second-hand and discontinued items from individual sellers. See <a href="/field-guides/how-to-use-xianyu/">how to use Xianyu</a>.</li>
+</ul>
+<p>A typical experienced haul mixes them: Taobao for the standard items, one or two Weidian pieces that exist nowhere else, everything consolidated in one warehouse shipment. Used that way — link in hand, agent in the middle, QC photos checked, freight shared — Weidian is a door into the part of Chinese e-commerce that never reaches export platforms. Used as a shortcut to cheap logos, it is a machine for losing parcels at the border. The difference is entirely in what you choose to buy.</p>
+""",
+ faq=[("Can foreigners buy from Weidian directly?",
+       "Practically no. Weidian is Chinese-only, payment assumes mainland methods such as Alipay or WeChat Pay, sellers ship to mainland addresses, and there is no international checkout. Overseas buyers order through a China shopping agent who buys domestically, photographs the item at their warehouse, and ships it internationally."),
+      ("What is a Weidian agent and what do they charge?",
+       "A Weidian agent is a shopping agent who purchases from Weidian micro-stores on your behalf. You pay the item price at the agent's exchange rate, domestic shipping to their warehouse, a service fee (percentage, flat, or folded into rates), and international freight billed on actual or volumetric weight, plus any import tax at home. Compare agents on the full stack for a realistic basket, not the headline fee."),
+      ("Is Weidian safe to buy from?",
+       "It depends entirely on the seller. Legitimate indie labels, handmade makers and fan-merch shops are Weidian's strength, but buyer protection is weak, returns from abroad are effectively impossible, and counterfeit listings are common. Vet seller history, demand real photos and size tables, check warehouse QC photos before shipping, and never buy branded goods at impossible prices — customs can seize counterfeits."),
+      ("How long does Weidian shipping take?",
+       "Two legs: domestic delivery from seller to the agent's warehouse (days, longer for pre-orders and made-to-order items, which can take weeks to produce), then international freight, which depends on the line you choose. Consolidating several orders into one shipment is slower but usually far cheaper per item.")]),
 
 ]
