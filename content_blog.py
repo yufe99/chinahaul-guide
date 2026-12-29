@@ -260,6 +260,11 @@ dict(slug="/blog/how-to-claim-china-tax-refund-airport/",
 </ul>
 <p>Read <a href="/blog/china-tax-refund-mistakes/">the mistakes post</a> before you shop, not after. The refund is worth roughly a tenth of your eligible spending; ten minutes of paperwork discipline is the cheapest money on the trip.</p>
 """,
+ howto=[("Gather forms and invoices before departure day","Check name, passport number and items on every refund form while you can still return to a store to fix an error. Keep goods packaged and unused."),
+      ("Estimate your refund","About 9% net on most goods (11% gross minus the roughly 2% agency fee); about 6% net on 9%-VAT goods. Knowing the figure helps you spot a short payment."),
+      ("Customs inspection first, before check-in","Go to the customs tax-refund inspection point with passport, forms, invoices and goods. Officers verify the items and stamp the forms — no stamp, no refund."),
+      ("Check in, clear security and immigration","Keep the stamped forms in your cabin baggage."),
+      ("Claim at the refund counter airside","Present stamped forms and passport; choose cash or card/bank payment where offered. Cash is capped at ¥20,000; larger amounts go by bank transfer.")],
  faq=[("Where do I claim the China tax refund at the airport?","Customs inspection landside before check-in, where forms are stamped against the unused goods, then the refund agency counter airside after immigration. Checking your bag first is the classic failure."),
       ("How much cash can I receive?","Cash refunds are capped at ¥20,000. Larger refunds are paid by bank transfer."),
       ("How long do I have to depart after buying?","Within 90 days of purchase for the standard refund, or 28 days if you used instant refund. Goods must leave unused, and you must have spent no more than 183 consecutive days in mainland China.")]),
@@ -293,6 +298,11 @@ dict(slug="/blog/alipay-for-foreigners-setup-guide/",
 <h2>Payment and the tax refund are separate</h2>
 <p>Paying by Alipay does not create a tax refund. The refund needs a designated store issuing the official form, at least ¥200 spent there in one day, and goods leaving China unused — about 9% net back. Instant-refund stores pay that refund at the till against a pre-authorisation on your bank card, which is another reason the linked card must be working and have headroom. Read <a href="/blog/instant-tax-refund-stores-by-city/">instant refund by city</a> and estimate baskets in the <a href="/tools/china-tax-refund-calculator/">calculator</a>. Set payment up early, and the rest of the <a href="/blog/china-shopping-apps-foreigners-need/">apps you need</a> fall into place around it.</p>
 """,
+ howto=[("Install Alipay and register","Install from your home app store and register with your mobile number; keep that number active while travelling for verification codes."),
+      ("Verify your identity with your passport","Use the name exactly as printed — mismatches between passport, bank card and account are a common cause of failed verification."),
+      ("Link your foreign bank card","Major international cards are accepted for linking; your bank may send its own confirmation, so do this where you can receive its messages."),
+      ("Test before you fly","Make a small test transaction if the app offers one, or confirm the card shows as active and selectable."),
+      ("Tell your bank and add a backup","Warn your bank about travel, check foreign-transaction fees, and set up WeChat Pay the same way as redundancy.")],
  faq=[("Can foreigners use Alipay in China?","Yes. Register with your mobile number, verify with your passport, and link a foreign bank card. Set it up and test before departure, and add WeChat Pay as backup."),
       ("Why did my Alipay verification fail?","Usually a name mismatch between passport, card and account, or a poor document photo. Copy passport details exactly and retry in good light."),
       ("Do I still need cash in China?","A modest reserve for rare cases. Malls, markets and taxis overwhelmingly take Alipay or WeChat Pay, provided your phone has data and charge.")]),
