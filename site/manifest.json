@@ -1,0 +1,12 @@
+{
+  "name": "ChinaHaul.guide",
+  "short_name": "ChinaHaul",
+  "description": "Independent China shopping guide: free tools, city and field guides, and the $14.99 45-day Haul Pass premium pack.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2a1454",
+  "icons": [
+    { "src": "/assets/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
