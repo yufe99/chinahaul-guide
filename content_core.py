@@ -51,7 +51,9 @@ dict(slug="/tools/", schema="CollectionPage",
 <div class="card"><h3><a href="/tools/china-visa-free-checker/">Visa-free eligibility checker</a></h3><p>49 countries get 30 days visa-free; 57 get 240-hour transit. Find out which list your passport is on.</p></div>
 </div>
 <p>These tools use the rules as reported in December 2026. They are planning aids, not official determinations — the store, the refund agency and the border officer make the real decisions.</p>
-"""),
+""",
+ faq=[("Are the ChinaHaul tools free?","Yes. The tax refund calculator, empty-suitcase checklist and visa-free checker are free, need no sign-up, and run in your browser — nothing you type is uploaded."),
+      ("Which tool should I use first?","Check visa-free eligibility first, then estimate your tax refund, then build the checklist. Entry rules decide whether the trip works at all.")]),
 
 dict(slug="/tools/china-tax-refund-calculator/", schema="WebApplication",
  title="China Tax Refund Calculator: How Much Do You Get Back?",
@@ -94,6 +96,11 @@ function calc(){
 calc();
 </script>
 """,
+ howto=[("Spend ¥200 or more in one designated store on one day","The minimum since 27 April 2025 is ¥200 in the same store on the same day; below that, no refund form is issued."),
+      ("Ask for the refund application form at the till","The store must be a designated tax-refund store. A normal receipt is not enough — keep the form and invoice together."),
+      ("Keep the goods unused and leave within 90 days","Goods must leave mainland China with you unused within 90 days of purchase (28 days for instant refund)."),
+      ("Get customs to stamp your forms before check-in","At the airport, customs inspection comes before you check your luggage; officers verify the goods match the forms and stamp them."),
+      ("Claim at the refund counter airside","Present the stamped forms and passport. Expect about 9% net on most goods (11% gross minus the roughly 2% agency fee); cash is capped at ¥20,000.")],
  faq=[("What is the minimum spend for a China tax refund?","¥200 in the same store on the same day, since 27 April 2025. Below that, no refund form is issued."),
       ("Why is my refund 9% and not 11%?","11% is the gross rate for 13%-VAT goods. The refund agency typically deducts about 2% of the invoice value, leaving roughly 9% net. For 9%-VAT goods the figures are 8% gross and about 6% net."),
       ("Can I get the refund in cash?","Yes, up to ¥20,000. Larger refunds are paid by bank transfer. Instant-refund stores can pay you in store against a card pre-authorisation.")]),
@@ -169,7 +176,13 @@ function build(){
 }
 build();
 </script>
-"""),
+""",
+ howto=[("Pick your main shopping city","Choose the city you will shop in most; the list adds that city's focus districts and traps."),
+      ("Set trip length and budget","Days and budget shape the list, including an estimated refund of roughly 9% if the full budget qualifies."),
+      ("Tick the categories you care about","Electronics, beauty, fashion, collectibles, tea and gifts, or household gadgets — each adds its own targets."),
+      ("Build, print, and tick items off","The checklist covers before-you-fly setup, shopping targets and tax-refund paperwork. Print it before departure.")],
+ faq=[("Is the checklist generator free?","Yes — free, no sign-up, and it runs in your browser. Nothing you enter is uploaded."),
+      ("What does the checklist cover?","Documents and payment setup before you fly, shopping targets by city and category, and the tax-refund paperwork sequence for the airport.")]),
 
 dict(slug="/tools/china-visa-free-checker/", schema="WebApplication",
  title="China Visa-Free Checker: 30-Day List and 240-Hour Transit",
@@ -258,7 +271,7 @@ dict(slug="/about/", schema="AboutPage",
 <p>Our editorial rules are simple. Policy facts cite the official announcement and its date. Prices carry the date they were checked and the store type they came from. Estimates are labelled estimates. Social-media view counts that cannot be audited — including the widely quoted 100-million-plus TikTok figure — are reported as claims, not used as evidence. When a category is not cheaper in China, we say so.</p>
 <p>We are not affiliated with the Chinese government, any retailer, any shopping agent or any brand named here. Brand names appear because shoppers search for them; naming a brand is not an endorsement and not a partnership.</p>
 <h2>What is live and what is planned</h2>
-<p>Live today: free tools, policy explainers, city and category guides, field guides, a growing blog and optional Google sign-in. The $14.99 45-day Haul Pass is on sale now (one payment, no auto-renewal, 14-day refund while unused). Planned: consults, personal-shopper referrals and labelled affiliate links. Planned features are marked planned everywhere they appear, including in our terms.</p>
+<p>Live today: free tools, policy explainers, city and category guides, field guides, a growing blog and optional Google sign-in. The $14.99 45-day Haul Pass is on sale now (one payment, no auto-renewal, 14-day refund while unused). Planned: consults, personal-shopper referrals and labelled affiliate links. The Haul Letter newsletter is planned too — its <a href="/newsletter/">waitlist</a> is open and stores your email only with your explicit consent. Planned features are marked planned everywhere they appear, including in our terms.</p>
 <p>Corrections are welcome at hello@chinahaul.guide — especially dated price checks and policy changes we have missed.</p>
 """),
 
@@ -300,7 +313,7 @@ dict(slug="/terms/", schema="WebPage",
 
 dict(slug="/privacy/", schema="WebPage",
  title="Privacy Policy — ChinaHaul.guide",
- desc="ChinaHaul.guide privacy: tools run in your browser, optional Google sign-in for the Haul Pass, payment via Waffo, and how email is handled.",
+ desc="ChinaHaul.guide privacy: tools run in your browser, optional Google sign-in for the Haul Pass, payment via Waffo, the newsletter waitlist, and how email is handled.",
  h1="Privacy policy",
  sub="Short, because the site collects very little.",
  crumb=[("Home","/"),("Privacy","")],
@@ -310,6 +323,8 @@ dict(slug="/privacy/", schema="WebPage",
 <h2>Accounts and payments</h2>
 <p>Sign-in is optional and uses Google: if you sign in we store your email address, display name and avatar URL, plus your Haul Pass entitlement (plan and expiry) so the premium pack can open on your account page. A signed session cookie keeps you signed in for up to 30 days. Haul Pass payment ($14.99, one payment, 45 days, no auto-renewal) is processed by Waffo on their hosted checkout; we never see or store your card details. We store the order record (email, amount, status) to credit and support your pass.</p>
 <p>Our hosting provider necessarily processes standard server logs (IP address, browser type, pages requested, timestamps) to serve and secure the site. If you email hello@chinahaul.guide, we receive your email address and whatever you include, and use it only to reply and to keep a record of corrections or partnership discussions.</p>
+<h2>Newsletter waitlist</h2>
+<p>If you join The Haul Letter waitlist, we store your email address, the time you consented, and the page you signed up on, in our hosting database (Cloudflare KV). We use it only to send the newsletter — monthly, planned, not sending yet — and waitlist updates. We do not sell or share the list. Every issue will carry an unsubscribe link; you can also email hello@chinahaul.guide to unsubscribe or have your address deleted. A short-lived, hashed rate-limit counter (not your raw IP address) helps stop signup abuse and expires within an hour.</p>
 <h2>Analytics and cookies</h2>
 <p>We use Google Analytics 4 and Microsoft Clarity to understand which guides are useful and where pages are confusing. These services set cookies and process usage data such as pages viewed, approximate location, device and browser type, referring site, and — for Clarity — aggregated interaction data such as clicks, scrolling and heatmaps/session replays with sensitive fields masked. This data is processed by Google and Microsoft under their own privacy policies. We use it only in aggregate to improve the guides; we do not use it to identify individual readers. You can block or delete these cookies in your browser, or use Google's analytics opt-out tools, and the guides and tools will still work. Affiliate links are not live yet; when they are added they will be labelled where they appear.</p>
 <h2>What we do not do</h2>
