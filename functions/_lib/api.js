@@ -9,6 +9,8 @@
 //   waffo:order:<id>             pending/credited checkout orders
 //   waffo:dedup:<env>-<eventId>  webhook idempotency markers
 //   waffo:event:<env>-<eventId>  verified webhook event log (diagnostics)
+//   newsletter:<email>           Haul Letter waitlist opt-in record
+//   newsletter-rl:<ip-hash>      short-lived signup rate-limit counter
 //
 // Canonical offer (pricing / terms / privacy / refund / FAQ aligned):
 //   Free $0: all guides, field guides, blog and the three tools, no
@@ -531,6 +533,84 @@ async function payStatus(env) {
   });
 }
 
+// --- Haul Letter waitlist (real opt-in, stored in KV) -------------------------
+// The newsletter itself is planned, not sending yet; the waitlist form
+// stores an explicit opt-in (unchecked consent box in the UI) so the
+// first issue can go to people who asked for it. No address is sold or
+// shared. Unsubscribe: token link in every future issue, or email
+// hello@chinahaul.guide (see /privacy/ and /newsletter/).
+const NEWSLETTER_CONSENT_VERSION = "haul-letter-waitlist-v1";
+const newsletterKey = (email) => `newsletter:${email.toLowerCase()}`;
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+async function newsletterRateLimited(request, env) {
+  const ip = request.headers.get("cf-connecting-ip") || "";
+  if (!ip) return false;
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(ip));
+  const key = `newsletter-rl:${b64url(digest).slice(0, 24)}`;
+  const rec = await kvJson(env, key).catch(() => null);
+  const count = (rec?.count ?? 0) + 1;
+  await kvPut(env, key, { count }, { expirationTtl: 3600 });
+  return count > 5;
+}
+
+async function newsletterSubscribe(request, env) {
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+  if (!kvBound(env)) return kvNotBound();
+  let data; try { data = await request.json(); } catch { return json({ error: "bad_json" }, 400); }
+  // Honeypot: bots fill the hidden "company" field; humans never see it.
+  if (data.company) return json({ ok: true, status: "subscribed" });
+  const email = String(data.email || "").trim().toLowerCase();
+  if (!EMAIL_RE.test(email) || email.length > 254) {
+    return json({ error: "invalid_email", hint: "Enter a valid email address." }, 400);
+  }
+  if (data.consent !== true) {
+    return json({ error: "consent_required", hint: "Tick the consent box so we know you asked to join." }, 400);
+  }
+  if (await newsletterRateLimited(request, env)) {
+    return json({ error: "rate_limited", hint: "Too many signups from this connection — try again in an hour, or email hello@chinahaul.guide." }, 429);
+  }
+  const source = typeof data.source === "string" && data.source.startsWith("/") && data.source.length <= 120
+    ? data.source : "/newsletter/";
+  const existing = await kvJson(env, newsletterKey(email));
+  const now = new Date().toISOString();
+  if (existing?.status === "subscribed") {
+    return json({ ok: true, status: "already_subscribed",
+      hint: "That address is already on the Haul Letter waitlist." });
+  }
+  await kvPut(env, newsletterKey(email), {
+    email,
+    status: "subscribed",
+    consent_at: now,
+    consent_version: NEWSLETTER_CONSENT_VERSION,
+    source,
+    unsubscribe_token: existing?.unsubscribe_token || crypto.randomUUID(),
+    created_at: existing?.created_at ?? now,
+    updated_at: now,
+  });
+  return json({ ok: true, status: "subscribed",
+    hint: "You are on the Haul Letter waitlist. The newsletter is planned, not sending yet — the first issue will go to this address, with an unsubscribe link in every email." });
+}
+
+async function newsletterUnsubscribe(request, env) {
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+  if (!kvBound(env)) return kvNotBound();
+  let data; try { data = await request.json(); } catch { return json({ error: "bad_json" }, 400); }
+  const email = String(data.email || "").trim().toLowerCase();
+  const rec = EMAIL_RE.test(email) ? await kvJson(env, newsletterKey(email)) : null;
+  // Token required so nobody can unsubscribe someone else's address;
+  // the token travels in the unsubscribe link of every future issue.
+  if (!rec || !data.token || data.token !== rec.unsubscribe_token) {
+    return json({ error: "invalid_unsubscribe_link",
+      hint: "Use the unsubscribe link in a Haul Letter email, or email hello@chinahaul.guide and we will remove you." }, 400);
+  }
+  rec.status = "unsubscribed";
+  rec.unsubscribed_at = new Date().toISOString();
+  rec.updated_at = rec.unsubscribed_at;
+  await kvPut(env, newsletterKey(email), rec);
+  return json({ ok: true, status: "unsubscribed" });
+}
+
 // --- Router -------------------------------------------------------------------
 export async function handleApi(request, env) {
   const url = new URL(request.url);
@@ -557,5 +637,7 @@ export async function handleApi(request, env) {
   if (path === "/api/waffo/checkout" || path === "/api/pay/checkout") return waffoCheckout(request, env);
   if (path === "/api/waffo/webhook") return waffoWebhook(request, env);
   if (path === "/api/pay/reconcile" || path === "/api/waffo/reconcile") return waffoReconcile(request, env);
+  if (path === "/api/newsletter/subscribe") return newsletterSubscribe(request, env);
+  if (path === "/api/newsletter/unsubscribe") return newsletterUnsubscribe(request, env);
   return json({ error: "not_found" }, 404);
 }
